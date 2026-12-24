@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:31:03.916470+00:00",
+ "generated_at": "2026-12-24T10:31:07.799450+00:00",
  "league_id": 1594445542,
  "season": 2026,
  "current_week": 16,
@@ -20,7 +20,7 @@
    "points_for": 1807.1,
    "points_against": 1534.1,
    "standing": 1,
-   "waiver_rank": 10,
+   "waiver_rank": 8,
    "roster": [
     {
      "id": 4362628,
@@ -48,7 +48,7 @@
      "proj_total": 50.13,
      "pts_total": 241.0,
      "proj_week": 16.71,
-     "pct_owned": 99.87
+     "pct_owned": 99.88
     },
     {
      "id": 4567048,
@@ -76,7 +76,7 @@
      "proj_total": 38.48,
      "pts_total": 186.5,
      "proj_week": 12.83,
-     "pct_owned": 96.76
+     "pct_owned": 96.78
     },
     {
      "id": 4569618,
@@ -104,7 +104,7 @@
      "proj_total": 46.71,
      "pts_total": 177.0,
      "proj_week": 7.79,
-     "pct_owned": 89.99
+     "pct_owned": 89.62
     },
     {
      "id": 16737,
@@ -118,7 +118,7 @@
      "proj_total": 33.15,
      "pts_total": 116.5,
      "proj_week": 16.58,
-     "pct_owned": 92.56
+     "pct_owned": 92.51
     },
     {
      "id": 4430027,
@@ -132,7 +132,7 @@
      "proj_total": 23.01,
      "pts_total": 103.0,
      "proj_week": 7.67,
-     "pct_owned": 95.02
+     "pct_owned": 94.97
     },
     {
      "id": -16026,
@@ -146,7 +146,7 @@
      "proj_total": 20.32,
      "pts_total": 128.0,
      "proj_week": 1.2,
-     "pct_owned": 95.33
+     "pct_owned": 95.18
     },
     {
      "id": 4426388,
@@ -160,7 +160,7 @@
      "proj_total": 31.73,
      "pts_total": 162.5,
      "proj_week": 10.58,
-     "pct_owned": 93.35
+     "pct_owned": 93.38
     },
     {
      "id": 4426385,
@@ -174,7 +174,7 @@
      "proj_total": 30.72,
      "pts_total": 74.0,
      "proj_week": 15.36,
-     "pct_owned": 91.96
+     "pct_owned": 91.32
     },
     {
      "id": 4036378,
@@ -188,7 +188,7 @@
      "proj_total": 53.17,
      "pts_total": 274.0,
      "proj_week": 8.86,
-     "pct_owned": 92.72
+     "pct_owned": 92.6
     },
     {
      "id": 4832955,
@@ -202,7 +202,7 @@
      "proj_total": 13.68,
      "pts_total": 123.5,
      "proj_week": 4.56,
-     "pct_owned": 65.79
+     "pct_owned": 64.99
     },
     {
      "id": 4362081,
@@ -216,7 +216,7 @@
      "proj_total": 24.08,
      "pts_total": 104.6,
      "proj_week": 8.03,
-     "pct_owned": 56.5
+     "pct_owned": 56.24
     },
     {
      "id": 4696044,
@@ -230,7 +230,7 @@
      "proj_total": 16.13,
      "pts_total": 69.0,
      "proj_week": 5.38,
-     "pct_owned": 31.43
+     "pct_owned": 31.28
     },
     {
      "id": 4429025,
@@ -244,7 +244,7 @@
      "proj_total": 18.41,
      "pts_total": 70.5,
      "proj_week": 6.14,
-     "pct_owned": 23.97
+     "pct_owned": 24.02
     }
    ]
   },
@@ -257,7 +257,7 @@
    "points_for": 1637.7999999999997,
    "points_against": 1669.7,
    "standing": 4,
-   "waiver_rank": 7,
+   "waiver_rank": 9,
    "roster": [
     {
      "id": 4429795,
@@ -271,7 +271,7 @@
      "proj_total": 68.62,
      "pts_total": 343.0,
      "proj_week": 22.87,
-     "pct_owned": 99.93
+     "pct_owned": 99.94
     },
     {
      "id": 4890973,
@@ -285,7 +285,7 @@
      "proj_total": 44.88,
      "pts_total": 181.0,
      "proj_week": 14.96,
-     "pct_owned": 98.51
+     "pct_owned": 98.59
     },
     {
      "id": 4595348,
@@ -299,7 +299,7 @@
      "proj_total": 37.98,
      "pts_total": 159.0,
      "proj_week": 12.66,
-     "pct_owned": 98.48
+     "pct_owned": 98.51
     },
     {
      "id": 4432620,
@@ -313,7 +313,7 @@
      "proj_total": 38.97,
      "pts_total": 135.5,
      "proj_week": 12.99,
-     "pct_owned": 96.09
+     "pct_owned": 96.23
     },
     {
      "id": 4047365,
@@ -327,7 +327,7 @@
      "proj_total": 42.11,
      "pts_total": 75.0,
      "proj_week": 21.05,
-     "pct_owned": 93.16
+     "pct_owned": 93.13
     },
     {
      "id": 4361050,
@@ -341,7 +341,7 @@
      "proj_total": 34.77,
      "pts_total": 164.5,
      "proj_week": 11.59,
-     "pct_owned": 97.54
+     "pct_owned": 97.59
     },
     {
      "id": 4429096,
@@ -355,7 +355,7 @@
      "proj_total": 48.68,
      "pts_total": 170.0,
      "proj_week": 16.23,
-     "pct_owned": 93.53
+     "pct_owned": 93.54
     },
     {
      "id": -16016,
@@ -369,7 +369,7 @@
      "proj_total": 19.42,
      "pts_total": 145.0,
      "proj_week": 1.14,
-     "pct_owned": 91.63
+     "pct_owned": 91.98
     },
     {
      "id": 4432577,
@@ -383,7 +383,7 @@
      "proj_total": 55.5,
      "pts_total": 251.0,
      "proj_week": 9.25,
-     "pct_owned": 85.84
+     "pct_owned": 85.69
     },
     {
      "id": 16800,
@@ -397,7 +397,7 @@
      "proj_total": 20.08,
      "pts_total": 84.0,
      "proj_week": 10.04,
-     "pct_owned": 89.61
+     "pct_owned": 89.41
     },
     {
      "id": 4608686,
@@ -411,7 +411,7 @@
      "proj_total": 27.04,
      "pts_total": 103.5,
      "proj_week": 9.01,
-     "pct_owned": 80.89
+     "pct_owned": 80.93
     },
     {
      "id": 4571557,
@@ -425,7 +425,7 @@
      "proj_total": 28.21,
      "pts_total": 140.5,
      "proj_week": 9.4,
-     "pct_owned": 69.46
+     "pct_owned": 68.96
     },
     {
      "id": 4699354,
@@ -439,7 +439,7 @@
      "proj_total": 24.37,
      "pts_total": 43.5,
      "proj_week": 8.12,
-     "pct_owned": 21.06
+     "pct_owned": 22.13
     },
     {
      "id": -16027,
@@ -453,21 +453,7 @@
      "proj_total": 15.91,
      "pts_total": 113.0,
      "proj_week": 0.94,
-     "pct_owned": 68.45
-    },
-    {
-     "id": 4429084,
-     "name": "Anthony Richardson Sr.",
-     "pos": "QB",
-     "nfl_team": "IND",
-     "slot": "BE",
-     "injury_status": "ACTIVE",
-     "injured": false,
-     "bye": 13,
-     "proj_total": 43.82,
-     "pts_total": 57.5,
-     "proj_week": 7.3,
-     "pct_owned": 48.69
+     "pct_owned": 68.24
     },
     {
      "id": 5220680,
@@ -481,7 +467,21 @@
      "proj_total": 24.86,
      "pts_total": 79.0,
      "proj_week": 8.29,
-     "pct_owned": 15.69
+     "pct_owned": 15.56
+    },
+    {
+     "id": 4837248,
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "nfl_team": "LV",
+     "slot": "BE",
+     "injury_status": "ACTIVE",
+     "injured": false,
+     "bye": 13,
+     "proj_total": 53.3,
+     "pts_total": 83.0,
+     "proj_week": 8.88,
+     "pct_owned": 57.05
     }
    ]
   },
@@ -494,7 +494,7 @@
    "points_for": 1702.6999999999998,
    "points_against": 1460.5,
    "standing": 3,
-   "waiver_rank": 8,
+   "waiver_rank": 6,
    "roster": [
     {
      "id": 4374302,
@@ -508,7 +508,7 @@
      "proj_total": 44.37,
      "pts_total": 208.0,
      "proj_week": 22.19,
-     "pct_owned": 99.83
+     "pct_owned": 99.84
     },
     {
      "id": 4432665,
@@ -522,7 +522,7 @@
      "proj_total": 37.61,
      "pts_total": 144.0,
      "proj_week": 12.54,
-     "pct_owned": 99.78
+     "pct_owned": 99.79
     },
     {
      "id": 4427366,
@@ -536,7 +536,7 @@
      "proj_total": 33.51,
      "pts_total": 86.0,
      "proj_week": 11.17,
-     "pct_owned": 92.98
+     "pct_owned": 92.96
     },
     {
      "id": 4430878,
@@ -550,7 +550,7 @@
      "proj_total": 50.03,
      "pts_total": 298.0,
      "proj_week": 16.68,
-     "pct_owned": 99.91
+     "pct_owned": 99.92
     },
     {
      "id": 3128429,
@@ -564,7 +564,7 @@
      "proj_total": 16.17,
      "pts_total": 53.5,
      "proj_week": 5.39,
-     "pct_owned": 51.37
+     "pct_owned": 51.35
     },
     {
      "id": 4882093,
@@ -578,7 +578,7 @@
      "proj_total": 44.8,
      "pts_total": 163.0,
      "proj_week": 14.93,
-     "pct_owned": 94.82
+     "pct_owned": 94.97
     },
     {
      "id": 3915511,
@@ -592,7 +592,7 @@
      "proj_total": 58.13,
      "pts_total": 304.0,
      "proj_week": 11.63,
-     "pct_owned": 99.3
+     "pct_owned": 99.29
     },
     {
      "id": 4432708,
@@ -620,7 +620,7 @@
      "proj_total": 22.49,
      "pts_total": 121.0,
      "proj_week": 1.32,
-     "pct_owned": 85.76
+     "pct_owned": 85.47
     },
     {
      "id": 4385690,
@@ -634,7 +634,7 @@
      "proj_total": 19.24,
      "pts_total": 90.5,
      "proj_week": 6.41,
-     "pct_owned": 75.23
+     "pct_owned": 74.96
     },
     {
      "id": 4685720,
@@ -648,7 +648,7 @@
      "proj_total": 49.87,
      "pts_total": 262.0,
      "proj_week": 8.31,
-     "pct_owned": 76.78
+     "pct_owned": 76.73
     },
     {
      "id": 4373678,
@@ -662,7 +662,7 @@
      "proj_total": 29.82,
      "pts_total": 136.0,
      "proj_week": 9.94,
-     "pct_owned": 75.07
+     "pct_owned": 75.31
     },
     {
      "id": 4686361,
@@ -676,7 +676,7 @@
      "proj_total": 33.17,
      "pts_total": 153.5,
      "proj_week": 11.06,
-     "pct_owned": 94.3
+     "pct_owned": 94.49
     },
     {
      "id": 3042519,
@@ -690,7 +690,7 @@
      "proj_total": 28.54,
      "pts_total": 132.0,
      "proj_week": 14.27,
-     "pct_owned": 83.25
+     "pct_owned": 83.12
     },
     {
      "id": 2576336,
@@ -704,7 +704,7 @@
      "proj_total": 0.12,
      "pts_total": 23.0,
      "proj_week": 0.04,
-     "pct_owned": 6.26
+     "pct_owned": 6.18
     },
     {
      "id": 4360739,
@@ -718,7 +718,7 @@
      "proj_total": 15.05,
      "pts_total": 20.0,
      "proj_week": 5.02,
-     "pct_owned": 0.83
+     "pct_owned": 0.82
     }
    ]
   },
@@ -731,7 +731,7 @@
    "points_for": 1626.8000000000002,
    "points_against": 1613.5,
    "standing": 6,
-   "waiver_rank": 5,
+   "waiver_rank": 4,
    "roster": [
     {
      "id": 4430807,
@@ -745,7 +745,7 @@
      "proj_total": 51.71,
      "pts_total": 230.5,
      "proj_week": 25.86,
-     "pct_owned": 99.76
+     "pct_owned": 99.78
     },
     {
      "id": 4258173,
@@ -759,7 +759,7 @@
      "proj_total": 32.64,
      "pts_total": 137.5,
      "proj_week": 10.88,
-     "pct_owned": 98.08
+     "pct_owned": 98.06
     },
     {
      "id": 4426354,
@@ -773,7 +773,7 @@
      "proj_total": 37.32,
      "pts_total": 162.0,
      "proj_week": 12.44,
-     "pct_owned": 98.04
+     "pct_owned": 98.05
     },
     {
      "id": 4596448,
@@ -787,7 +787,7 @@
      "proj_total": 33.58,
      "pts_total": 211.0,
      "proj_week": 16.79,
-     "pct_owned": 94.38
+     "pct_owned": 94.09
     },
     {
      "id": 4431459,
@@ -801,7 +801,7 @@
      "proj_total": 21.56,
      "pts_total": 87.0,
      "proj_week": 7.19,
-     "pct_owned": 92.07
+     "pct_owned": 92.08
     },
     {
      "id": 4685278,
@@ -815,7 +815,7 @@
      "proj_total": 29.67,
      "pts_total": 150.5,
      "proj_week": 9.89,
-     "pct_owned": 92.86
+     "pct_owned": 92.89
     },
     {
      "id": 12483,
@@ -829,7 +829,7 @@
      "proj_total": 33.57,
      "pts_total": 191.0,
      "proj_week": 5.59,
-     "pct_owned": 69.25
+     "pct_owned": 68.92
     },
     {
      "id": 4248528,
@@ -843,7 +843,7 @@
      "proj_total": 40.55,
      "pts_total": 212.0,
      "proj_week": 20.27,
-     "pct_owned": 97.71
+     "pct_owned": 97.73
     },
     {
      "id": 4360310,
@@ -857,7 +857,7 @@
      "proj_total": 50.04,
      "pts_total": 212.0,
      "proj_week": 10.01,
-     "pct_owned": 90.72
+     "pct_owned": 90.81
     },
     {
      "id": -16025,
@@ -871,7 +871,7 @@
      "proj_total": 24.06,
      "pts_total": 123.0,
      "proj_week": 1.42,
-     "pct_owned": 80.34
+     "pct_owned": 79.47
     },
     {
      "id": 4688813,
@@ -885,7 +885,7 @@
      "proj_total": 21.06,
      "pts_total": 89.5,
      "proj_week": 7.02,
-     "pct_owned": 74.25
+     "pct_owned": 73.83
     },
     {
      "id": 4600981,
@@ -899,7 +899,7 @@
      "proj_total": 30.3,
      "pts_total": 108.5,
      "proj_week": 10.1,
-     "pct_owned": 66.67
+     "pct_owned": 67.7
     },
     {
      "id": 4568490,
@@ -913,7 +913,7 @@
      "proj_total": 28.96,
      "pts_total": 80.5,
      "proj_week": 9.65,
-     "pct_owned": 72.51
+     "pct_owned": 72.59
     },
     {
      "id": 4430871,
@@ -927,7 +927,7 @@
      "proj_total": 22.37,
      "pts_total": 42.5,
      "proj_week": 7.46,
-     "pct_owned": 78.91
+     "pct_owned": 80.46
     },
     {
      "id": 4601080,
@@ -941,7 +941,7 @@
      "proj_total": 0.62,
      "pts_total": 45.5,
      "proj_week": 0.21,
-     "pct_owned": 29.65
+     "pct_owned": 27.94
     },
     {
      "id": 5081335,
@@ -955,7 +955,7 @@
      "proj_total": 0.0,
      "pts_total": 124.8,
      "proj_week": 0.0,
-     "pct_owned": 33.57
+     "pct_owned": 31.35
     }
    ]
   },
@@ -996,7 +996,7 @@
      "proj_total": 0.0,
      "pts_total": 15.5,
      "proj_week": 0.0,
-     "pct_owned": 59.47
+     "pct_owned": 59.26
     },
     {
      "id": 4361307,
@@ -1010,7 +1010,7 @@
      "proj_total": 34.98,
      "pts_total": 175.0,
      "proj_week": 11.66,
-     "pct_owned": 99.77
+     "pct_owned": 99.78
     },
     {
      "id": 4696981,
@@ -1024,7 +1024,7 @@
      "proj_total": 31.42,
      "pts_total": 117.0,
      "proj_week": 10.47,
-     "pct_owned": 90.45
+     "pct_owned": 90.49
     },
     {
      "id": 4431299,
@@ -1038,7 +1038,7 @@
      "proj_total": 30.25,
      "pts_total": 145.0,
      "proj_week": 10.08,
-     "pct_owned": 91.43
+     "pct_owned": 91.44
     },
     {
      "id": 3916148,
@@ -1052,7 +1052,7 @@
      "proj_total": 49.23,
      "pts_total": 192.5,
      "proj_week": 16.41,
-     "pct_owned": 96.33
+     "pct_owned": 96.47
     },
     {
      "id": 3916433,
@@ -1066,7 +1066,7 @@
      "proj_total": 25.56,
      "pts_total": 113.5,
      "proj_week": 8.52,
-     "pct_owned": 80.79
+     "pct_owned": 80.75
     },
     {
      "id": 2976212,
@@ -1080,7 +1080,7 @@
      "proj_total": 26.18,
      "pts_total": 124.5,
      "proj_week": 13.09,
-     "pct_owned": 86.46
+     "pct_owned": 86.21
     },
     {
      "id": 4832800,
@@ -1094,7 +1094,7 @@
      "proj_total": 28.9,
      "pts_total": 87.5,
      "proj_week": 9.63,
-     "pct_owned": 63.76
+     "pct_owned": 63.67
     },
     {
      "id": 4711533,
@@ -1108,7 +1108,7 @@
      "proj_total": 34.35,
      "pts_total": 108.0,
      "proj_week": 17.18,
-     "pct_owned": 82.99
+     "pct_owned": 82.93
     },
     {
      "id": 17372,
@@ -1122,7 +1122,7 @@
      "proj_total": 29.23,
      "pts_total": 125.8,
      "proj_week": 9.74,
-     "pct_owned": 48.99
+     "pct_owned": 48.61
     },
     {
      "id": 4612826,
@@ -1136,7 +1136,7 @@
      "proj_total": 30.1,
      "pts_total": 93.5,
      "proj_week": 10.03,
-     "pct_owned": 87.75
+     "pct_owned": 87.81
     },
     {
      "id": 4038441,
@@ -1150,7 +1150,7 @@
      "proj_total": 24.53,
      "pts_total": 96.0,
      "proj_week": 8.18,
-     "pct_owned": 42.29
+     "pct_owned": 42.33
     },
     {
      "id": 4572680,
@@ -1164,7 +1164,7 @@
      "proj_total": 0.0,
      "pts_total": 78.0,
      "proj_week": 0.0,
-     "pct_owned": 54.21
+     "pct_owned": 53.7
     },
     {
      "id": 4688380,
@@ -1178,7 +1178,7 @@
      "proj_total": 50.09,
      "pts_total": 220.0,
      "proj_week": 8.35,
-     "pct_owned": 66.17
+     "pct_owned": 67.18
     },
     {
      "id": -16020,
@@ -1192,7 +1192,7 @@
      "proj_total": 16.34,
      "pts_total": 79.0,
      "proj_week": 0.96,
-     "pct_owned": 29.93
+     "pct_owned": 29.38
     }
    ]
   },
@@ -1205,7 +1205,7 @@
    "points_for": 1602.1,
    "points_against": 1509.3,
    "standing": 5,
-   "waiver_rank": 6,
+   "waiver_rank": 5,
    "roster": [
     {
      "id": 4262921,
@@ -1219,7 +1219,7 @@
      "proj_total": 47.57,
      "pts_total": 169.5,
      "proj_week": 15.86,
-     "pct_owned": 99.81
+     "pct_owned": 99.82
     },
     {
      "id": 3918298,
@@ -1233,7 +1233,7 @@
      "proj_total": 67.51,
      "pts_total": 316.5,
      "proj_week": 11.25,
-     "pct_owned": 99.89
+     "pct_owned": 99.9
     },
     {
      "id": 4379399,
@@ -1247,7 +1247,7 @@
      "proj_total": 49.04,
      "pts_total": 238.0,
      "proj_week": 16.35,
-     "pct_owned": 99.75
+     "pct_owned": 99.77
     },
     {
      "id": 4361579,
@@ -1261,7 +1261,7 @@
      "proj_total": 49.33,
      "pts_total": 215.0,
      "proj_week": 16.44,
-     "pct_owned": 98.53
+     "pct_owned": 98.55
     },
     {
      "id": 4239993,
@@ -1275,7 +1275,7 @@
      "proj_total": 33.74,
      "pts_total": 175.0,
      "proj_week": 11.25,
-     "pct_owned": 98.35
+     "pct_owned": 98.36
     },
     {
      "id": 4569173,
@@ -1289,7 +1289,7 @@
      "proj_total": 41.12,
      "pts_total": 165.5,
      "proj_week": 13.71,
-     "pct_owned": 91.33
+     "pct_owned": 91.37
     },
     {
      "id": 3121023,
@@ -1303,7 +1303,7 @@
      "proj_total": 16.64,
      "pts_total": 59.5,
      "proj_week": 5.55,
-     "pct_owned": 54.0
+     "pct_owned": 53.87
     },
     {
      "id": 4361741,
@@ -1317,7 +1317,7 @@
      "proj_total": 67.25,
      "pts_total": 285.0,
      "proj_week": 11.21,
-     "pct_owned": 98.93
+     "pct_owned": 98.91
     },
     {
      "id": 4575131,
@@ -1331,7 +1331,7 @@
      "proj_total": 31.38,
      "pts_total": 92.5,
      "proj_week": 10.46,
-     "pct_owned": 75.37
+     "pct_owned": 74.79
     },
     {
      "id": 3126486,
@@ -1345,7 +1345,7 @@
      "proj_total": 34.33,
      "pts_total": 109.0,
      "proj_week": 17.16,
-     "pct_owned": 83.9
+     "pct_owned": 83.83
     },
     {
      "id": 4695883,
@@ -1359,7 +1359,7 @@
      "proj_total": 28.67,
      "pts_total": 113.5,
      "proj_week": 9.56,
-     "pct_owned": 82.01
+     "pct_owned": 81.88
     },
     {
      "id": 4360248,
@@ -1373,7 +1373,7 @@
      "proj_total": 19.02,
      "pts_total": 86.5,
      "proj_week": 9.51,
-     "pct_owned": 71.83
+     "pct_owned": 71.75
     },
     {
      "id": 3917232,
@@ -1387,7 +1387,7 @@
      "proj_total": 28.93,
      "pts_total": 148.9,
      "proj_week": 9.64,
-     "pct_owned": 83.42
+     "pct_owned": 83.05
     },
     {
      "id": 4597500,
@@ -1401,7 +1401,7 @@
      "proj_total": 19.83,
      "pts_total": 75.5,
      "proj_week": 6.61,
-     "pct_owned": 36.51
+     "pct_owned": 36.21
     },
     {
      "id": -16007,
@@ -1415,7 +1415,7 @@
      "proj_total": 19.92,
      "pts_total": 94.0,
      "proj_week": 1.17,
-     "pct_owned": 84.72
+     "pct_owned": 83.77
     },
     {
      "id": 4869645,
@@ -1429,7 +1429,7 @@
      "proj_total": 24.13,
      "pts_total": 89.5,
      "proj_week": 8.04,
-     "pct_owned": 39.29
+     "pct_owned": 39.06
     }
    ]
   },
@@ -1442,7 +1442,7 @@
    "points_for": 1315.6000000000001,
    "points_against": 1521.3,
    "standing": 7,
-   "waiver_rank": 4,
+   "waiver_rank": 3,
    "roster": [
     {
      "id": 4426515,
@@ -1456,7 +1456,7 @@
      "proj_total": 0.0,
      "pts_total": 135.0,
      "proj_week": 0.0,
-     "pct_owned": 61.12
+     "pct_owned": 60.99
     },
     {
      "id": 4685382,
@@ -1470,7 +1470,7 @@
      "proj_total": 35.48,
      "pts_total": 122.0,
      "proj_week": 11.83,
-     "pct_owned": 92.41
+     "pct_owned": 92.52
     },
     {
      "id": 4685472,
@@ -1484,7 +1484,7 @@
      "proj_total": 35.84,
      "pts_total": 195.0,
      "proj_week": 11.95,
-     "pct_owned": 97.93
+     "pct_owned": 97.95
     },
     {
      "id": 4432773,
@@ -1498,7 +1498,7 @@
      "proj_total": 11.29,
      "pts_total": 40.0,
      "proj_week": 3.76,
-     "pct_owned": 30.02
+     "pct_owned": 30.04
     },
     {
      "id": 4431611,
@@ -1512,7 +1512,7 @@
      "proj_total": 53.89,
      "pts_total": 210.5,
      "proj_week": 8.98,
-     "pct_owned": 92.61
+     "pct_owned": 92.69
     },
     {
      "id": 4870653,
@@ -1526,7 +1526,7 @@
      "proj_total": 25.66,
      "pts_total": 112.5,
      "proj_week": 8.55,
-     "pct_owned": 79.03
+     "pct_owned": 78.77
     },
     {
      "id": 15847,
@@ -1554,7 +1554,7 @@
      "proj_total": 17.17,
      "pts_total": 104.5,
      "proj_week": 5.72,
-     "pct_owned": 34.26
+     "pct_owned": 33.99
     },
     {
      "id": 4430539,
@@ -1568,7 +1568,7 @@
      "proj_total": 14.49,
      "pts_total": 73.0,
      "proj_week": 4.83,
-     "pct_owned": 39.2
+     "pct_owned": 38.94
     },
     {
      "id": 3054850,
@@ -1582,7 +1582,7 @@
      "proj_total": 9.81,
      "pts_total": 79.5,
      "proj_week": 3.27,
-     "pct_owned": 35.58
+     "pct_owned": 35.38
     },
     {
      "id": 4685702,
@@ -1610,7 +1610,7 @@
      "proj_total": 21.6,
      "pts_total": 115.0,
      "proj_week": 7.2,
-     "pct_owned": 65.33
+     "pct_owned": 65.0
     },
     {
      "id": 4366031,
@@ -1624,7 +1624,7 @@
      "proj_total": 21.39,
      "pts_total": 54.5,
      "proj_week": 10.69,
-     "pct_owned": 38.26
+     "pct_owned": 38.03
     },
     {
      "id": 4360698,
@@ -1638,7 +1638,7 @@
      "proj_total": 0.0,
      "pts_total": 80.0,
      "proj_week": 0.0,
-     "pct_owned": 25.02
+     "pct_owned": 24.09
     },
     {
      "id": 3124679,
@@ -1652,7 +1652,7 @@
      "proj_total": 37.16,
      "pts_total": 148.9,
      "proj_week": 12.39,
-     "pct_owned": 73.81
+     "pct_owned": 74.69
     },
     {
      "id": -16009,
@@ -1666,7 +1666,7 @@
      "proj_total": 11.69,
      "pts_total": 93.0,
      "proj_week": 0.69,
-     "pct_owned": 41.66
+     "pct_owned": 40.22
     }
    ]
   },
@@ -1679,7 +1679,7 @@
    "points_for": 1336.8999999999999,
    "points_against": 1538.6,
    "standing": 9,
-   "waiver_rank": 2,
+   "waiver_rank": 10,
    "roster": [
     {
      "id": 3929630,
@@ -1693,7 +1693,7 @@
      "proj_total": 0.0,
      "pts_total": 96.5,
      "proj_week": 0.0,
-     "pct_owned": 91.55
+     "pct_owned": 87.97
     },
     {
      "id": 4362238,
@@ -1721,7 +1721,7 @@
      "proj_total": 37.42,
      "pts_total": 160.0,
      "proj_week": 18.71,
-     "pct_owned": 98.47
+     "pct_owned": 98.45
     },
     {
      "id": 4567750,
@@ -1735,7 +1735,7 @@
      "proj_total": 22.85,
      "pts_total": 93.0,
      "proj_week": 7.62,
-     "pct_owned": 89.29
+     "pct_owned": 89.11
     },
     {
      "id": 4569987,
@@ -1749,7 +1749,7 @@
      "proj_total": 36.02,
      "pts_total": 154.5,
      "proj_week": 12.01,
-     "pct_owned": 93.69
+     "pct_owned": 93.67
     },
     {
      "id": 4871023,
@@ -1763,7 +1763,7 @@
      "proj_total": 25.4,
      "pts_total": 136.5,
      "proj_week": 12.7,
-     "pct_owned": 92.69
+     "pct_owned": 92.46
     },
     {
      "id": 4428331,
@@ -1777,7 +1777,7 @@
      "proj_total": 21.6,
      "pts_total": 82.5,
      "proj_week": 7.2,
-     "pct_owned": 89.7
+     "pct_owned": 89.46
     },
     {
      "id": 3139477,
@@ -1791,7 +1791,7 @@
      "proj_total": 50.61,
      "pts_total": 229.0,
      "proj_week": 8.44,
-     "pct_owned": 92.15
+     "pct_owned": 91.9
     },
     {
      "id": 2971573,
@@ -1805,7 +1805,7 @@
      "proj_total": 31.67,
      "pts_total": 152.3,
      "proj_week": 10.56,
-     "pct_owned": 89.98
+     "pct_owned": 89.9
     },
     {
      "id": 4036133,
@@ -1819,7 +1819,7 @@
      "proj_total": 27.01,
      "pts_total": 113.5,
      "proj_week": 13.51,
-     "pct_owned": 91.55
+     "pct_owned": 91.57
     },
     {
      "id": 3116164,
@@ -1833,7 +1833,7 @@
      "proj_total": 16.29,
      "pts_total": 84.5,
      "proj_week": 5.43,
-     "pct_owned": 29.58
+     "pct_owned": 29.25
     },
     {
      "id": 14880,
@@ -1847,63 +1847,63 @@
      "proj_total": 42.48,
      "pts_total": 240.0,
      "proj_week": 7.08,
-     "pct_owned": 64.22
-    },
-    {
-     "id": 5083754,
-     "name": "Ryan Flournoy",
-     "pos": "WR",
-     "nfl_team": "DAL",
-     "slot": "BE",
-     "injury_status": "ACTIVE",
-     "injured": false,
-     "bye": 14,
-     "proj_total": 18.88,
-     "pts_total": 93.0,
-     "proj_week": 6.29,
-     "pct_owned": 18.84
+     "pct_owned": 63.94
     },
     {
      "id": -16028,
      "name": "Commanders D/ST",
      "pos": "D/ST",
      "nfl_team": "WSH",
-     "slot": "D/ST",
+     "slot": "BE",
      "injury_status": "NORMAL",
      "injured": false,
      "bye": 7,
      "proj_total": 16.77,
      "pts_total": 81.0,
      "proj_week": 0.99,
-     "pct_owned": 25.8
-    },
-    {
-     "id": 4682648,
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "nfl_team": "NYG",
-     "slot": "BE",
-     "injury_status": "ACTIVE",
-     "injured": false,
-     "bye": 8,
-     "proj_total": 19.72,
-     "pts_total": 77.5,
-     "proj_week": 6.57,
-     "pct_owned": 30.85
+     "pct_owned": 25.36
     },
     {
      "id": -16005,
      "name": "Browns D/ST",
      "pos": "D/ST",
      "nfl_team": "CLE",
-     "slot": "BE",
+     "slot": "D/ST",
      "injury_status": "NORMAL",
      "injured": false,
      "bye": 11,
      "proj_total": 18.38,
      "pts_total": 90.0,
      "proj_week": 1.08,
-     "pct_owned": 61.13
+     "pct_owned": 60.81
+    },
+    {
+     "id": 4883647,
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "nfl_team": "TEN",
+     "slot": "BE",
+     "injury_status": "ACTIVE",
+     "injured": false,
+     "bye": 9,
+     "proj_total": 22.24,
+     "pts_total": 82.5,
+     "proj_week": 7.41,
+     "pct_owned": 32.09
+    },
+    {
+     "id": 4887558,
+     "name": "Emanuel Wilson",
+     "pos": "RB",
+     "nfl_team": "SEA",
+     "slot": "BE",
+     "injury_status": "ACTIVE",
+     "injured": false,
+     "bye": 11,
+     "proj_total": 25.52,
+     "pts_total": 94.0,
+     "proj_week": 8.51,
+     "pct_owned": 43.18
     }
    ]
   },
@@ -1916,7 +1916,7 @@
    "points_for": 1792.4999999999998,
    "points_against": 1503.0,
    "standing": 2,
-   "waiver_rank": 9,
+   "waiver_rank": 7,
    "roster": [
     {
      "id": 3117251,
@@ -1930,7 +1930,7 @@
      "proj_total": 57.65,
      "pts_total": 268.0,
      "proj_week": 19.22,
-     "pct_owned": 99.9
+     "pct_owned": 99.91
     },
     {
      "id": 4242335,
@@ -1944,7 +1944,7 @@
      "proj_total": 40.99,
      "pts_total": 204.0,
      "proj_week": 13.66,
-     "pct_owned": 99.3
+     "pct_owned": 99.32
     },
     {
      "id": 4361370,
@@ -1958,7 +1958,7 @@
      "proj_total": 38.13,
      "pts_total": 185.0,
      "proj_week": 12.71,
-     "pct_owned": 98.82
+     "pct_owned": 98.84
     },
     {
      "id": 4429615,
@@ -1986,7 +1986,7 @@
      "proj_total": 22.36,
      "pts_total": 68.5,
      "proj_week": 7.45,
-     "pct_owned": 82.69
+     "pct_owned": 83.12
     },
     {
      "id": 3915416,
@@ -2000,7 +2000,7 @@
      "proj_total": 34.44,
      "pts_total": 133.0,
      "proj_week": 11.48,
-     "pct_owned": 93.26
+     "pct_owned": 93.28
     },
     {
      "id": 4038815,
@@ -2014,7 +2014,7 @@
      "proj_total": 23.72,
      "pts_total": 53.5,
      "proj_week": 7.91,
-     "pct_owned": 55.51
+     "pct_owned": 55.56
     },
     {
      "id": 4426338,
@@ -2028,7 +2028,7 @@
      "proj_total": 51.46,
      "pts_total": 193.0,
      "proj_week": 8.58,
-     "pct_owned": 70.54
+     "pct_owned": 70.46
     },
     {
      "id": 3040151,
@@ -2056,7 +2056,7 @@
      "proj_total": 57.38,
      "pts_total": 298.0,
      "proj_week": 19.13,
-     "pct_owned": 99.19
+     "pct_owned": 99.21
     },
     {
      "id": 2577417,
@@ -2070,7 +2070,7 @@
      "proj_total": 57.42,
      "pts_total": 286.0,
      "proj_week": 9.57,
-     "pct_owned": 93.91
+     "pct_owned": 93.9
     },
     {
      "id": 4567104,
@@ -2084,7 +2084,7 @@
      "proj_total": 27.94,
      "pts_total": 139.3,
      "proj_week": 9.31,
-     "pct_owned": 84.58
+     "pct_owned": 84.31
     },
     {
      "id": 4427095,
@@ -2098,7 +2098,7 @@
      "proj_total": 17.47,
      "pts_total": 98.0,
      "proj_week": 5.82,
-     "pct_owned": 34.11
+     "pct_owned": 33.78
     },
     {
      "id": 4360569,
@@ -2112,7 +2112,7 @@
      "proj_total": 23.24,
      "pts_total": 66.0,
      "proj_week": 7.75,
-     "pct_owned": 61.06
+     "pct_owned": 60.64
     },
     {
      "id": -16012,
@@ -2126,7 +2126,7 @@
      "proj_total": 21.33,
      "pts_total": 96.0,
      "proj_week": 1.25,
-     "pct_owned": 68.5
+     "pct_owned": 66.85
     }
    ]
   },
@@ -2139,7 +2139,7 @@
    "points_for": 1414.9999999999998,
    "points_against": 1613.5,
    "standing": 8,
-   "waiver_rank": 3,
+   "waiver_rank": 2,
    "roster": [
     {
      "id": 4241478,
@@ -2153,7 +2153,7 @@
      "proj_total": 37.46,
      "pts_total": 129.0,
      "proj_week": 12.49,
-     "pct_owned": 96.83
+     "pct_owned": 96.86
     },
     {
      "id": 4430737,
@@ -2167,7 +2167,7 @@
      "proj_total": 23.36,
      "pts_total": 165.0,
      "proj_week": 7.79,
-     "pct_owned": 94.95
+     "pct_owned": 94.79
     },
     {
      "id": 4683062,
@@ -2181,7 +2181,7 @@
      "proj_total": 12.79,
      "pts_total": 65.5,
      "proj_week": 4.26,
-     "pct_owned": 46.95
+     "pct_owned": 46.85
     },
     {
      "id": 5083076,
@@ -2195,7 +2195,7 @@
      "proj_total": 27.12,
      "pts_total": 137.0,
      "proj_week": 9.04,
-     "pct_owned": 93.72
+     "pct_owned": 93.75
     },
     {
      "id": 4239996,
@@ -2209,7 +2209,7 @@
      "proj_total": 38.16,
      "pts_total": 78.0,
      "proj_week": 12.72,
-     "pct_owned": 88.12
+     "pct_owned": 88.3
     },
     {
      "id": 5082424,
@@ -2223,7 +2223,7 @@
      "proj_total": 0.0,
      "pts_total": 106.4,
      "proj_week": 0.0,
-     "pct_owned": 24.34
+     "pct_owned": 23.83
     },
     {
      "id": 4701936,
@@ -2237,7 +2237,7 @@
      "proj_total": 41.43,
      "pts_total": 195.5,
      "proj_week": 13.81,
-     "pct_owned": 97.87
+     "pct_owned": 97.9
     },
     {
      "id": -16008,
@@ -2251,7 +2251,7 @@
      "proj_total": 17.45,
      "pts_total": 90.0,
      "proj_week": 1.03,
-     "pct_owned": 52.37
+     "pct_owned": 54.0
     },
     {
      "id": 4429059,
@@ -2265,7 +2265,7 @@
      "proj_total": 26.35,
      "pts_total": 84.0,
      "proj_week": 8.78,
-     "pct_owned": 62.08
+     "pct_owned": 61.85
     },
     {
      "id": 4870795,
@@ -2279,7 +2279,7 @@
      "proj_total": 16.53,
      "pts_total": 83.0,
      "proj_week": 5.51,
-     "pct_owned": 40.54
+     "pct_owned": 40.4
     },
     {
      "id": 4249087,
@@ -2293,7 +2293,7 @@
      "proj_total": 30.28,
      "pts_total": 147.7,
      "proj_week": 10.09,
-     "pct_owned": 40.42
+     "pct_owned": 43.4
     },
     {
      "id": 4702555,
@@ -2307,7 +2307,7 @@
      "proj_total": 41.0,
      "pts_total": 134.5,
      "proj_week": 13.67,
-     "pct_owned": 94.03
+     "pct_owned": 93.92
     },
     {
      "id": 3046779,
@@ -2321,7 +2321,7 @@
      "proj_total": 49.7,
      "pts_total": 243.0,
      "proj_week": 8.28,
-     "pct_owned": 91.38
+     "pct_owned": 91.31
     },
     {
      "id": 4047650,
@@ -2335,7 +2335,7 @@
      "proj_total": 26.84,
      "pts_total": 110.0,
      "proj_week": 8.95,
-     "pct_owned": 83.89
+     "pct_owned": 83.84
     },
     {
      "id": 4576297,
@@ -2349,7 +2349,7 @@
      "proj_total": 17.05,
      "pts_total": 74.5,
      "proj_week": 5.68,
-     "pct_owned": 50.99
+     "pct_owned": 50.24
     },
     {
      "id": 4361432,
@@ -2363,7 +2363,7 @@
      "proj_total": 20.8,
      "pts_total": 61.0,
      "proj_week": 6.93,
-     "pct_owned": 35.81
+     "pct_owned": 35.6
     }
    ]
   }
@@ -2413,21 +2413,7 @@
    "proj_total": 26.49,
    "pts_total": 116.3,
    "proj_week": 8.83,
-   "pct_owned": 81.98
-  },
-  {
-   "id": 4870808,
-   "name": "Jeremiyah Love",
-   "pos": "RB",
-   "nfl_team": "ARI",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 14,
-   "proj_total": 24.94,
-   "pts_total": 44.5,
-   "proj_week": 12.47,
-   "pct_owned": 80.34
+   "pct_owned": 81.69
   },
   {
    "id": -16034,
@@ -2441,7 +2427,21 @@
    "proj_total": 18.22,
    "pts_total": 77.0,
    "proj_week": 1.07,
-   "pct_owned": 79.86
+   "pct_owned": 81.28
+  },
+  {
+   "id": 4870808,
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "nfl_team": "ARI",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 14,
+   "proj_total": 24.94,
+   "pts_total": 44.5,
+   "proj_week": 12.47,
+   "pct_owned": 80.31
   },
   {
    "id": 4372016,
@@ -2455,7 +2455,7 @@
    "proj_total": 23.32,
    "pts_total": 99.0,
    "proj_week": 7.77,
-   "pct_owned": 78.49
+   "pct_owned": 78.36
   },
   {
    "id": 4689936,
@@ -2469,7 +2469,7 @@
    "proj_total": 27.92,
    "pts_total": 127.0,
    "proj_week": 9.31,
-   "pct_owned": 73.32
+   "pct_owned": 73.46
   },
   {
    "id": 4685247,
@@ -2483,7 +2483,7 @@
    "proj_total": 28.69,
    "pts_total": 133.0,
    "proj_week": 9.56,
-   "pct_owned": 66.81
+   "pct_owned": 67.11
   },
   {
    "id": 4429205,
@@ -2497,7 +2497,7 @@
    "proj_total": 26.26,
    "pts_total": 74.5,
    "proj_week": 8.75,
-   "pct_owned": 66.67
+   "pct_owned": 67.07
   },
   {
    "id": 3916387,
@@ -2511,7 +2511,7 @@
    "proj_total": 0.0,
    "pts_total": 76.0,
    "proj_week": 0.0,
-   "pct_owned": 66.57
+   "pct_owned": 66.37
   },
   {
    "id": -16030,
@@ -2525,7 +2525,7 @@
    "proj_total": 22.26,
    "pts_total": 101.0,
    "proj_week": 1.31,
-   "pct_owned": 62.45
+   "pct_owned": 61.87
   },
   {
    "id": -16014,
@@ -2539,7 +2539,7 @@
    "proj_total": 24.25,
    "pts_total": 87.0,
    "proj_week": 1.43,
-   "pct_owned": 61.7
+   "pct_owned": 61.84
   },
   {
    "id": 4431452,
@@ -2553,7 +2553,7 @@
    "proj_total": 0.0,
    "pts_total": 170.0,
    "proj_week": 0.0,
-   "pct_owned": 57.82
+   "pct_owned": 57.6
   },
   {
    "id": 2473037,
@@ -2567,21 +2567,7 @@
    "proj_total": 27.86,
    "pts_total": 117.3,
    "proj_week": 9.29,
-   "pct_owned": 54.85
-  },
-  {
-   "id": 4837248,
-   "name": "Fernando Mendoza",
-   "pos": "QB",
-   "nfl_team": "LV",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 13,
-   "proj_total": 53.3,
-   "pts_total": 83.0,
-   "proj_week": 8.88,
-   "pct_owned": 54.09
+   "pct_owned": 55.22
   },
   {
    "id": 4360635,
@@ -2595,7 +2581,7 @@
    "proj_total": 16.83,
    "pts_total": 51.5,
    "proj_week": 5.61,
-   "pct_owned": 52.59
+   "pct_owned": 51.41
   },
   {
    "id": -16003,
@@ -2609,7 +2595,7 @@
    "proj_total": 14.38,
    "pts_total": 95.0,
    "proj_week": 0.85,
-   "pct_owned": 51.7
+   "pct_owned": 50.99
   },
   {
    "id": 4035538,
@@ -2623,7 +2609,7 @@
    "proj_total": 0.0,
    "pts_total": 61.0,
    "proj_week": 0.0,
-   "pct_owned": 50.05
+   "pct_owned": 49.74
   },
   {
    "id": -16002,
@@ -2637,7 +2623,21 @@
    "proj_total": 17.2,
    "pts_total": 65.0,
    "proj_week": 1.01,
-   "pct_owned": 49.63
+   "pct_owned": 49.07
+  },
+  {
+   "id": 4429084,
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "nfl_team": "IND",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 13,
+   "proj_total": 43.82,
+   "pts_total": 57.5,
+   "proj_week": 7.3,
+   "pct_owned": 47.87
   },
   {
    "id": 3046439,
@@ -2651,7 +2651,7 @@
    "proj_total": 18.36,
    "pts_total": 97.5,
    "proj_week": 6.12,
-   "pct_owned": 47.66
+   "pct_owned": 47.79
   },
   {
    "id": 5081397,
@@ -2665,7 +2665,7 @@
    "proj_total": 21.23,
    "pts_total": 59.0,
    "proj_week": 7.08,
-   "pct_owned": 47.61
+   "pct_owned": 46.96
   },
   {
    "id": 15818,
@@ -2679,7 +2679,7 @@
    "proj_total": 16.09,
    "pts_total": 97.0,
    "proj_week": 5.36,
-   "pct_owned": 47.21
+   "pct_owned": 46.9
   },
   {
    "id": 4243331,
@@ -2693,7 +2693,7 @@
    "proj_total": 18.75,
    "pts_total": 65.0,
    "proj_week": 6.25,
-   "pct_owned": 45.23
+   "pct_owned": 44.24
   },
   {
    "id": 4241985,
@@ -2707,7 +2707,7 @@
    "proj_total": 16.69,
    "pts_total": 67.0,
    "proj_week": 5.56,
-   "pct_owned": 43.71
+   "pct_owned": 43.64
   },
   {
    "id": 3116365,
@@ -2721,7 +2721,7 @@
    "proj_total": 10.16,
    "pts_total": 58.0,
    "proj_week": 3.39,
-   "pct_owned": 43.43
+   "pct_owned": 43.31
   },
   {
    "id": 4880281,
@@ -2735,7 +2735,7 @@
    "proj_total": 18.32,
    "pts_total": 40.0,
    "proj_week": 6.11,
-   "pct_owned": 42.78
+   "pct_owned": 42.25
   },
   {
    "id": 4361411,
@@ -2749,7 +2749,7 @@
    "proj_total": 16.45,
    "pts_total": 103.0,
    "proj_week": 5.48,
-   "pct_owned": 40.18
+   "pct_owned": 39.79
   },
   {
    "id": -16033,
@@ -2763,77 +2763,7 @@
    "proj_total": 18.63,
    "pts_total": 75.0,
    "proj_week": 1.1,
-   "pct_owned": 39.1
-  },
-  {
-   "id": 3912547,
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "nfl_team": "SEA",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 39.47,
-   "pts_total": 150.0,
-   "proj_week": 6.58,
-   "pct_owned": 38.98
-  },
-  {
-   "id": 4371733,
-   "name": "Kenny Gainwell",
-   "pos": "RB",
-   "nfl_team": "TB",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 10,
-   "proj_total": 0.0,
-   "pts_total": 61.5,
-   "proj_week": 0.0,
-   "pct_owned": 38.8
-  },
-  {
-   "id": 4432710,
-   "name": "TreVeyon Henderson",
-   "pos": "RB",
-   "nfl_team": "NE",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 11,
-   "proj_total": 6.42,
-   "pts_total": 26.5,
-   "proj_week": 3.21,
-   "pct_owned": 38.77
-  },
-  {
-   "id": 3116389,
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "nfl_team": "CIN",
-   "slot": "",
-   "injury_status": "QUESTIONABLE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 17.67,
-   "pts_total": 71.5,
-   "proj_week": 8.84,
-   "pct_owned": 38.47
-  },
-  {
-   "id": 4697815,
-   "name": "Rachaad White",
-   "pos": "RB",
-   "nfl_team": "WSH",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 7,
-   "proj_total": 6.29,
-   "pts_total": 67.5,
-   "proj_week": 2.1,
-   "pct_owned": 38.19
+   "pct_owned": 39.31
   },
   {
    "id": 4038941,
@@ -2847,7 +2777,77 @@
    "proj_total": 43.78,
    "pts_total": 167.0,
    "proj_week": 7.3,
-   "pct_owned": 37.94
+   "pct_owned": 38.79
+  },
+  {
+   "id": 4432710,
+   "name": "TreVeyon Henderson",
+   "pos": "RB",
+   "nfl_team": "NE",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 11,
+   "proj_total": 6.42,
+   "pts_total": 26.5,
+   "proj_week": 3.21,
+   "pct_owned": 38.68
+  },
+  {
+   "id": 4371733,
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "nfl_team": "TB",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 10,
+   "proj_total": 0.0,
+   "pts_total": 61.5,
+   "proj_week": 0.0,
+   "pct_owned": 38.68
+  },
+  {
+   "id": 3912547,
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "nfl_team": "SEA",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 39.47,
+   "pts_total": 150.0,
+   "proj_week": 6.58,
+   "pct_owned": 38.63
+  },
+  {
+   "id": 4697815,
+   "name": "Rachaad White",
+   "pos": "RB",
+   "nfl_team": "WSH",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 7,
+   "proj_total": 6.29,
+   "pts_total": 67.5,
+   "proj_week": 2.1,
+   "pct_owned": 38.04
+  },
+  {
+   "id": 3116389,
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "nfl_team": "CIN",
+   "slot": "",
+   "injury_status": "QUESTIONABLE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 17.67,
+   "pts_total": 71.5,
+   "proj_week": 8.84,
+   "pct_owned": 37.54
   },
   {
    "id": 4428718,
@@ -2861,7 +2861,7 @@
    "proj_total": 20.24,
    "pts_total": 123.0,
    "proj_week": 6.75,
-   "pct_owned": 37.38
+   "pct_owned": 37.39
   },
   {
    "id": 4685512,
@@ -2875,7 +2875,7 @@
    "proj_total": 0.0,
    "pts_total": 33.0,
    "proj_week": 0.0,
-   "pct_owned": 36.71
+   "pct_owned": 36.55
   },
   {
    "id": 3052587,
@@ -2889,77 +2889,7 @@
    "proj_total": 44.54,
    "pts_total": 128.0,
    "proj_week": 7.42,
-   "pct_owned": 36.56
-  },
-  {
-   "id": 4887558,
-   "name": "Emanuel Wilson",
-   "pos": "RB",
-   "nfl_team": "SEA",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 25.52,
-   "pts_total": 94.0,
-   "proj_week": 8.51,
-   "pct_owned": 36.45
-  },
-  {
-   "id": -16021,
-   "name": "Eagles D/ST",
-   "pos": "D/ST",
-   "nfl_team": "PHI",
-   "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 10,
-   "proj_total": 9.67,
-   "pts_total": 48.0,
-   "proj_week": 0.57,
-   "pct_owned": 34.6
-  },
-  {
-   "id": 17427,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "nfl_team": "CHI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 27.21,
-   "pts_total": 117.9,
-   "proj_week": 9.07,
-   "pct_owned": 34.58
-  },
-  {
-   "id": 3116165,
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
-   "nfl_team": "TB",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 10.68,
-   "pts_total": 49.5,
-   "proj_week": 3.56,
-   "pct_owned": 32.38
-  },
-  {
-   "id": 4360078,
-   "name": "Alec Pierce",
-   "pos": "WR",
-   "nfl_team": "IND",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 13,
-   "proj_total": 0.0,
-   "pts_total": 9.5,
-   "proj_week": 0.0,
-   "pct_owned": 32.13
+   "pct_owned": 36.12
   },
   {
    "id": -16018,
@@ -2973,21 +2903,63 @@
    "proj_total": 17.02,
    "pts_total": 55.0,
    "proj_week": 1.0,
-   "pct_owned": 31.21
+   "pct_owned": 36.05
   },
   {
-   "id": -16004,
-   "name": "Bengals D/ST",
+   "id": 17427,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "nfl_team": "CHI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 27.21,
+   "pts_total": 117.9,
+   "proj_week": 9.07,
+   "pct_owned": 34.75
+  },
+  {
+   "id": -16021,
+   "name": "Eagles D/ST",
    "pos": "D/ST",
-   "nfl_team": "CIN",
+   "nfl_team": "PHI",
    "slot": "",
    "injury_status": [],
    "injured": false,
-   "bye": 6,
-   "proj_total": 16.35,
-   "pts_total": 74.0,
-   "proj_week": 0.96,
-   "pct_owned": 30.3
+   "bye": 10,
+   "proj_total": 9.67,
+   "pts_total": 48.0,
+   "proj_week": 0.57,
+   "pct_owned": 34.3
+  },
+  {
+   "id": 3116165,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "nfl_team": "TB",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 10.68,
+   "pts_total": 49.5,
+   "proj_week": 3.56,
+   "pct_owned": 32.33
+  },
+  {
+   "id": 4360078,
+   "name": "Alec Pierce",
+   "pos": "WR",
+   "nfl_team": "IND",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 13,
+   "proj_total": 0.0,
+   "pts_total": 9.5,
+   "proj_week": 0.0,
+   "pct_owned": 32.07
   },
   {
    "id": 3929645,
@@ -3001,7 +2973,35 @@
    "proj_total": 22.22,
    "pts_total": 82.5,
    "proj_week": 7.41,
-   "pct_owned": 30.18
+   "pct_owned": 31.34
+  },
+  {
+   "id": 4682648,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "nfl_team": "NYG",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 8,
+   "proj_total": 19.72,
+   "pts_total": 77.5,
+   "proj_week": 6.57,
+   "pct_owned": 30.42
+  },
+  {
+   "id": -16004,
+   "name": "Bengals D/ST",
+   "pos": "D/ST",
+   "nfl_team": "CIN",
+   "slot": "",
+   "injury_status": [],
+   "injured": false,
+   "bye": 6,
+   "proj_total": 16.35,
+   "pts_total": 74.0,
+   "proj_week": 0.96,
+   "pct_owned": 30.08
   },
   {
    "id": 4034949,
@@ -3015,7 +3015,7 @@
    "proj_total": 24.98,
    "pts_total": 81.9,
    "proj_week": 8.33,
-   "pct_owned": 29.96
+   "pct_owned": 29.89
   },
   {
    "id": 4360689,
@@ -3029,7 +3029,7 @@
    "proj_total": 30.87,
    "pts_total": 173.0,
    "proj_week": 7.72,
-   "pct_owned": 29.88
+   "pct_owned": 29.73
   },
   {
    "id": 4360761,
@@ -3043,7 +3043,7 @@
    "proj_total": 0.0,
    "pts_total": 90.5,
    "proj_week": 0.0,
-   "pct_owned": 29.6
+   "pct_owned": 29.55
   },
   {
    "id": 3055899,
@@ -3057,21 +3057,7 @@
    "proj_total": 0.0,
    "pts_total": 71.4,
    "proj_week": 0.0,
-   "pct_owned": 29.18
-  },
-  {
-   "id": 4883647,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "nfl_team": "TEN",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 9,
-   "proj_total": 22.24,
-   "pts_total": 82.5,
-   "proj_week": 7.41,
-   "pct_owned": 29.01
+   "pct_owned": 29.06
   },
   {
    "id": 4569587,
@@ -3085,7 +3071,7 @@
    "proj_total": 0.0,
    "pts_total": 57.0,
    "proj_week": 0.0,
-   "pct_owned": 28.88
+   "pct_owned": 28.82
   },
   {
    "id": 4035687,
@@ -3099,7 +3085,7 @@
    "proj_total": 7.22,
    "pts_total": 15.0,
    "proj_week": 2.41,
-   "pct_owned": 28.61
+   "pct_owned": 28.52
   },
   {
    "id": 4362619,
@@ -3113,7 +3099,7 @@
    "proj_total": 3.05,
    "pts_total": 74.0,
    "proj_week": 1.02,
-   "pct_owned": 28.29
+   "pct_owned": 27.85
   },
   {
    "id": 3150744,
@@ -3127,7 +3113,7 @@
    "proj_total": 23.41,
    "pts_total": 129.0,
    "proj_week": 7.8,
-   "pct_owned": 27.73
+   "pct_owned": 27.51
   },
   {
    "id": -16017,
@@ -3141,7 +3127,7 @@
    "proj_total": 15.69,
    "pts_total": 71.0,
    "proj_week": 0.92,
-   "pct_owned": 26.67
+   "pct_owned": 26.63
   },
   {
    "id": 4432762,
@@ -3155,7 +3141,7 @@
    "proj_total": 45.99,
    "pts_total": 61.0,
    "proj_week": 7.66,
-   "pct_owned": 26.64
+   "pct_owned": 26.17
   },
   {
    "id": 3121422,
@@ -3169,21 +3155,7 @@
    "proj_total": 0.0,
    "pts_total": 36.5,
    "proj_week": 0.0,
-   "pct_owned": 26.04
-  },
-  {
-   "id": 3117256,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "nfl_team": "HOU",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 8,
-   "proj_total": 19.7,
-   "pts_total": 80.5,
-   "proj_week": 6.57,
-   "pct_owned": 25.69
+   "pct_owned": 26.01
   },
   {
    "id": 4360234,
@@ -3197,7 +3169,21 @@
    "proj_total": 25.71,
    "pts_total": 136.2,
    "proj_week": 8.57,
-   "pct_owned": 25.66
+   "pct_owned": 25.87
+  },
+  {
+   "id": 3117256,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "nfl_team": "HOU",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 8,
+   "proj_total": 19.7,
+   "pts_total": 80.5,
+   "proj_week": 6.57,
+   "pct_owned": 25.61
   },
   {
    "id": 4242355,
@@ -3211,7 +3197,7 @@
    "proj_total": 0.0,
    "pts_total": 42.5,
    "proj_week": 0.0,
-   "pct_owned": 25.33
+   "pct_owned": 25.1
   },
   {
    "id": 4433970,
@@ -3225,7 +3211,7 @@
    "proj_total": 49.91,
    "pts_total": 106.0,
    "proj_week": 8.32,
-   "pct_owned": 25.02
+   "pct_owned": 24.91
   },
   {
    "id": 4686422,
@@ -3239,7 +3225,7 @@
    "proj_total": 24.59,
    "pts_total": 93.5,
    "proj_week": 8.2,
-   "pct_owned": 24.89
+   "pct_owned": 24.78
   },
   {
    "id": 4429160,
@@ -3253,35 +3239,7 @@
    "proj_total": 0.0,
    "pts_total": 18.5,
    "proj_week": 0.0,
-   "pct_owned": 24.7
-  },
-  {
-   "id": 4678008,
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "nfl_team": "CAR",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 5,
-   "proj_total": 13.35,
-   "pts_total": 25.0,
-   "proj_week": 4.45,
-   "pct_owned": 24.38
-  },
-  {
-   "id": 4710855,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "nfl_team": "LAR",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 17.06,
-   "pts_total": 67.0,
-   "proj_week": 5.69,
-   "pct_owned": 24.38
+   "pct_owned": 24.69
   },
   {
    "id": 4372780,
@@ -3295,7 +3253,35 @@
    "proj_total": 16.56,
    "pts_total": 93.0,
    "proj_week": 5.52,
-   "pct_owned": 24.27
+   "pct_owned": 24.29
+  },
+  {
+   "id": 4678008,
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "nfl_team": "CAR",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 5,
+   "proj_total": 13.35,
+   "pts_total": 25.0,
+   "proj_week": 4.45,
+   "pct_owned": 24.25
+  },
+  {
+   "id": 4710855,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "nfl_team": "LAR",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 17.06,
+   "pts_total": 67.0,
+   "proj_week": 5.69,
+   "pct_owned": 24.08
   },
   {
    "id": 4685261,
@@ -3309,7 +3295,7 @@
    "proj_total": 16.26,
    "pts_total": 72.5,
    "proj_week": 5.42,
-   "pct_owned": 24.14
+   "pct_owned": 24.01
   },
   {
    "id": 4040715,
@@ -3323,7 +3309,7 @@
    "proj_total": 0.0,
    "pts_total": 75.0,
    "proj_week": 0.0,
-   "pct_owned": 23.17
+   "pct_owned": 23.15
   },
   {
    "id": 5081432,
@@ -3337,7 +3323,7 @@
    "proj_total": 21.9,
    "pts_total": 89.5,
    "proj_week": 10.95,
-   "pct_owned": 22.62
+   "pct_owned": 22.51
   },
   {
    "id": 4685415,
@@ -3351,7 +3337,7 @@
    "proj_total": 5.87,
    "pts_total": 19.0,
    "proj_week": 1.96,
-   "pct_owned": 22.0
+   "pct_owned": 21.97
   },
   {
    "id": 4723820,
@@ -3365,63 +3351,7 @@
    "proj_total": 16.81,
    "pts_total": 55.0,
    "proj_week": 5.6,
-   "pct_owned": 21.55
-  },
-  {
-   "id": 4879194,
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "nfl_team": "JAX",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 7,
-   "proj_total": 11.2,
-   "pts_total": 65.5,
-   "proj_week": 3.73,
-   "pct_owned": 20.26
-  },
-  {
-   "id": 4361529,
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "nfl_team": "DET",
-   "slot": "",
-   "injury_status": "QUESTIONABLE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 4.01,
-   "pts_total": 7.5,
-   "proj_week": 2.01,
-   "pct_owned": 19.84
-  },
-  {
-   "id": 4429023,
-   "name": "MarShawn Lloyd",
-   "pos": "RB",
-   "nfl_team": "GB",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 0.0,
-   "pts_total": 45.5,
-   "proj_week": 0.0,
-   "pct_owned": 19.52
-  },
-  {
-   "id": 4912274,
-   "name": "Sione Vaki",
-   "pos": "RB",
-   "nfl_team": "DET",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 6.29,
-   "pts_total": 33.0,
-   "proj_week": 2.1,
-   "pct_owned": 19.21
+   "pct_owned": 21.33
   },
   {
    "id": -16024,
@@ -3435,7 +3365,49 @@
    "proj_total": 13.07,
    "pts_total": 61.0,
    "proj_week": 0.77,
-   "pct_owned": 19.06
+   "pct_owned": 20.6
+  },
+  {
+   "id": 4879194,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "nfl_team": "JAX",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 7,
+   "proj_total": 11.2,
+   "pts_total": 65.5,
+   "proj_week": 3.73,
+   "pct_owned": 19.92
+  },
+  {
+   "id": 4361529,
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "nfl_team": "DET",
+   "slot": "",
+   "injury_status": "QUESTIONABLE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 4.01,
+   "pts_total": 7.5,
+   "proj_week": 2.01,
+   "pct_owned": 19.52
+  },
+  {
+   "id": 4429023,
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 0.0,
+   "pts_total": 45.5,
+   "proj_week": 0.0,
+   "pct_owned": 19.46
   },
   {
    "id": 4429086,
@@ -3449,7 +3421,35 @@
    "proj_total": 17.55,
    "pts_total": 83.0,
    "proj_week": 5.85,
-   "pct_owned": 18.99
+   "pct_owned": 18.85
+  },
+  {
+   "id": 5083754,
+   "name": "Ryan Flournoy",
+   "pos": "WR",
+   "nfl_team": "DAL",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 14,
+   "proj_total": 18.88,
+   "pts_total": 93.0,
+   "proj_week": 6.29,
+   "pct_owned": 18.72
+  },
+  {
+   "id": 4912274,
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "nfl_team": "DET",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 6.29,
+   "pts_total": 33.0,
+   "proj_week": 2.1,
+   "pct_owned": 18.63
   },
   {
    "id": 4689114,
@@ -3466,48 +3466,6 @@
    "pct_owned": 18.6
   },
   {
-   "id": 3917315,
-   "name": "Kyler Murray",
-   "pos": "QB",
-   "nfl_team": "MIN",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 0.0,
-   "pts_total": 67.0,
-   "proj_week": 0.0,
-   "pct_owned": 18.53
-  },
-  {
-   "id": 4040761,
-   "name": "Devin Singletary",
-   "pos": "RB",
-   "nfl_team": "NYG",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 8,
-   "proj_total": 0.0,
-   "pts_total": 43.5,
-   "proj_week": 0.0,
-   "pct_owned": 18.2
-  },
-  {
-   "id": 4682745,
-   "name": "Jaylen Wright",
-   "pos": "RB",
-   "nfl_team": "MIA",
-   "slot": "",
-   "injury_status": "QUESTIONABLE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 8.48,
-   "pts_total": 22.0,
-   "proj_week": 4.24,
-   "pct_owned": 17.91
-  },
-  {
    "id": 4241474,
    "name": "Brian Robinson Jr.",
    "pos": "RB",
@@ -3519,63 +3477,21 @@
    "proj_total": 13.35,
    "pts_total": 52.5,
    "proj_week": 4.45,
-   "pct_owned": 17.71
+   "pct_owned": 18.58
   },
   {
-   "id": 2576925,
-   "name": "Darren Waller",
-   "pos": "TE",
-   "nfl_team": "CAR",
-   "slot": "",
-   "injury_status": "QUESTIONABLE",
-   "injured": false,
-   "bye": 5,
-   "proj_total": 15.28,
-   "pts_total": 84.0,
-   "proj_week": 7.64,
-   "pct_owned": 17.58
-  },
-  {
-   "id": 4710714,
-   "name": "De'Zhaun Stribling",
-   "pos": "WR",
-   "nfl_team": "SF",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 8,
-   "proj_total": 0.0,
-   "pts_total": 0.0,
-   "proj_week": 0.0,
-   "pct_owned": 16.66
-  },
-  {
-   "id": -16029,
-   "name": "Panthers D/ST",
-   "pos": "D/ST",
-   "nfl_team": "CAR",
-   "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 5,
-   "proj_total": 16.71,
-   "pts_total": 53.0,
-   "proj_week": 0.98,
-   "pct_owned": 15.98
-  },
-  {
-   "id": 15864,
-   "name": "Geno Smith",
+   "id": 3917315,
+   "name": "Kyler Murray",
    "pos": "QB",
-   "nfl_team": "NYJ",
+   "nfl_team": "MIN",
    "slot": "",
    "injury_status": "ACTIVE",
    "injured": false,
-   "bye": 13,
-   "proj_total": 42.73,
-   "pts_total": 183.0,
-   "proj_week": 7.12,
-   "pct_owned": 15.77
+   "bye": 6,
+   "proj_total": 0.0,
+   "pts_total": 67.0,
+   "proj_week": 0.0,
+   "pct_owned": 18.47
   },
   {
    "id": 4686728,
@@ -3589,7 +3505,91 @@
    "proj_total": 18.42,
    "pts_total": 58.0,
    "proj_week": 6.14,
-   "pct_owned": 15.62
+   "pct_owned": 18.0
+  },
+  {
+   "id": 4040761,
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "nfl_team": "NYG",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 8,
+   "proj_total": 0.0,
+   "pts_total": 43.5,
+   "proj_week": 0.0,
+   "pct_owned": 17.98
+  },
+  {
+   "id": 4682745,
+   "name": "Jaylen Wright",
+   "pos": "RB",
+   "nfl_team": "MIA",
+   "slot": "",
+   "injury_status": "QUESTIONABLE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 8.48,
+   "pts_total": 22.0,
+   "proj_week": 4.24,
+   "pct_owned": 17.42
+  },
+  {
+   "id": 2576925,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "nfl_team": "CAR",
+   "slot": "",
+   "injury_status": "QUESTIONABLE",
+   "injured": false,
+   "bye": 5,
+   "proj_total": 15.28,
+   "pts_total": 84.0,
+   "proj_week": 7.64,
+   "pct_owned": 17.39
+  },
+  {
+   "id": 4710714,
+   "name": "De'Zhaun Stribling",
+   "pos": "WR",
+   "nfl_team": "SF",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 8,
+   "proj_total": 0.0,
+   "pts_total": 0.0,
+   "proj_week": 0.0,
+   "pct_owned": 16.64
+  },
+  {
+   "id": -16029,
+   "name": "Panthers D/ST",
+   "pos": "D/ST",
+   "nfl_team": "CAR",
+   "slot": "",
+   "injury_status": [],
+   "injured": false,
+   "bye": 5,
+   "proj_total": 16.71,
+   "pts_total": 53.0,
+   "proj_week": 0.98,
+   "pct_owned": 16.11
+  },
+  {
+   "id": 15864,
+   "name": "Geno Smith",
+   "pos": "QB",
+   "nfl_team": "NYJ",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 13,
+   "proj_total": 42.73,
+   "pts_total": 183.0,
+   "proj_week": 7.12,
+   "pct_owned": 15.65
   },
   {
    "id": 4362249,
@@ -3603,7 +3603,7 @@
    "proj_total": 0.0,
    "pts_total": 4.0,
    "proj_week": 0.0,
-   "pct_owned": 15.35
+   "pct_owned": 15.33
   },
   {
    "id": 4032473,
@@ -3617,7 +3617,21 @@
    "proj_total": 12.11,
    "pts_total": 37.5,
    "proj_week": 4.04,
-   "pct_owned": 15.21
+   "pct_owned": 15.18
+  },
+  {
+   "id": 4429013,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "nfl_team": "PHI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 26.49,
+   "pts_total": 14.5,
+   "proj_week": 8.83,
+   "pct_owned": 14.52
   },
   {
    "id": 3068267,
@@ -3631,7 +3645,7 @@
    "proj_total": 15.94,
    "pts_total": 42.5,
    "proj_week": 5.31,
-   "pct_owned": 14.6
+   "pct_owned": 14.43
   },
   {
    "id": 4574716,
@@ -3645,7 +3659,7 @@
    "proj_total": 0.0,
    "pts_total": 25.9,
    "proj_week": 0.0,
-   "pct_owned": 14.36
+   "pct_owned": 14.35
   },
   {
    "id": 4697745,
@@ -3659,21 +3673,7 @@
    "proj_total": 22.74,
    "pts_total": 74.1,
    "proj_week": 7.58,
-   "pct_owned": 13.86
-  },
-  {
-   "id": 4428557,
-   "name": "Tyjae Spears",
-   "pos": "RB",
-   "nfl_team": "TEN",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 9,
-   "proj_total": 0.0,
-   "pts_total": 18.0,
-   "proj_week": 0.0,
-   "pct_owned": 13.59
+   "pct_owned": 13.82
   },
   {
    "id": 4569682,
@@ -3687,21 +3687,21 @@
    "proj_total": 15.02,
    "pts_total": 52.0,
    "proj_week": 5.01,
-   "pct_owned": 13.58
+   "pct_owned": 13.6
   },
   {
-   "id": -16019,
-   "name": "Giants D/ST",
-   "pos": "D/ST",
-   "nfl_team": "NYG",
+   "id": 4428557,
+   "name": "Tyjae Spears",
+   "pos": "RB",
+   "nfl_team": "TEN",
    "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 8,
-   "proj_total": 13.04,
-   "pts_total": 77.0,
-   "proj_week": 0.77,
-   "pct_owned": 13.51
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 9,
+   "proj_total": 0.0,
+   "pts_total": 18.0,
+   "proj_week": 0.0,
+   "pct_owned": 13.57
   },
   {
    "id": 2985659,
@@ -3715,7 +3715,21 @@
    "proj_total": 26.17,
    "pts_total": 118.9,
    "proj_week": 8.72,
-   "pct_owned": 13.46
+   "pct_owned": 13.45
+  },
+  {
+   "id": -16019,
+   "name": "Giants D/ST",
+   "pos": "D/ST",
+   "nfl_team": "NYG",
+   "slot": "",
+   "injury_status": [],
+   "injured": false,
+   "bye": 8,
+   "proj_total": 13.04,
+   "pts_total": 77.0,
+   "proj_week": 0.77,
+   "pct_owned": 13.27
   },
   {
    "id": 2991662,
@@ -3729,7 +3743,7 @@
    "proj_total": 22.29,
    "pts_total": 68.0,
    "proj_week": 7.43,
-   "pct_owned": 13.03
+   "pct_owned": 12.99
   },
   {
    "id": 2977187,
@@ -3743,7 +3757,7 @@
    "proj_total": 18.38,
    "pts_total": 85.5,
    "proj_week": 6.13,
-   "pct_owned": 12.73
+   "pct_owned": 12.71
   },
   {
    "id": 5083315,
@@ -3771,7 +3785,7 @@
    "proj_total": 18.14,
    "pts_total": 50.0,
    "proj_week": 6.05,
-   "pct_owned": 12.34
+   "pct_owned": 12.3
   },
   {
    "id": 15683,
@@ -3785,7 +3799,7 @@
    "proj_total": 27.65,
    "pts_total": 26.3,
    "proj_week": 9.22,
-   "pct_owned": 12.05
+   "pct_owned": 11.95
   },
   {
    "id": 2573401,
@@ -3799,7 +3813,7 @@
    "proj_total": 12.09,
    "pts_total": 61.0,
    "proj_week": 4.03,
-   "pct_owned": 11.9
+   "pct_owned": 11.59
   },
   {
    "id": 4869461,
@@ -3813,7 +3827,7 @@
    "proj_total": 24.46,
    "pts_total": 102.8,
    "proj_week": 8.15,
-   "pct_owned": 11.64
+   "pct_owned": 11.43
   },
   {
    "id": 4258620,
@@ -3827,7 +3841,7 @@
    "proj_total": 27.47,
    "pts_total": 127.0,
    "proj_week": 9.16,
-   "pct_owned": 11.12
+   "pct_owned": 11.15
   },
   {
    "id": 4569603,
@@ -3841,7 +3855,7 @@
    "proj_total": 0.0,
    "pts_total": 72.5,
    "proj_week": 0.0,
-   "pct_owned": 11.01
+   "pct_owned": 10.95
   },
   {
    "id": 4596334,
@@ -3855,21 +3869,7 @@
    "proj_total": 6.52,
    "pts_total": 36.5,
    "proj_week": 2.17,
-   "pct_owned": 10.92
-  },
-  {
-   "id": 4360438,
-   "name": "Brandon Aiyuk",
-   "pos": "WR",
-   "nfl_team": "None",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": null,
-   "proj_total": 8.93,
-   "pts_total": 0.0,
-   "proj_week": 4.47,
-   "pct_owned": 10.84
+   "pct_owned": 10.83
   },
   {
    "id": 4241463,
@@ -3883,7 +3883,21 @@
    "proj_total": 10.39,
    "pts_total": 60.0,
    "proj_week": 3.46,
-   "pct_owned": 10.79
+   "pct_owned": 10.71
+  },
+  {
+   "id": 4360438,
+   "name": "Brandon Aiyuk",
+   "pos": "WR",
+   "nfl_team": "None",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": null,
+   "proj_total": 8.93,
+   "pts_total": 0.0,
+   "proj_week": 4.47,
+   "pct_owned": 10.56
   },
   {
    "id": 4635008,
@@ -3897,7 +3911,7 @@
    "proj_total": 14.69,
    "pts_total": 70.0,
    "proj_week": 4.9,
-   "pct_owned": 9.94
+   "pct_owned": 9.91
   },
   {
    "id": -16013,
@@ -3911,7 +3925,7 @@
    "proj_total": 9.79,
    "pts_total": 56.0,
    "proj_week": 0.58,
-   "pct_owned": 8.78
+   "pct_owned": 8.58
   },
   {
    "id": 2578570,
@@ -3925,7 +3939,7 @@
    "proj_total": 34.42,
    "pts_total": 165.5,
    "proj_week": 5.74,
-   "pct_owned": 8.57
+   "pct_owned": 8.53
   },
   {
    "id": 3122840,
@@ -3939,35 +3953,7 @@
    "proj_total": 0.0,
    "pts_total": 146.0,
    "proj_week": 0.0,
-   "pct_owned": 8.26
-  },
-  {
-   "id": 4429013,
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "nfl_team": "PHI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 26.49,
-   "pts_total": 14.5,
-   "proj_week": 8.83,
-   "pct_owned": 7.94
-  },
-  {
-   "id": 4568024,
-   "name": "Josh Williams",
-   "pos": "RB",
-   "nfl_team": "TB",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 9.56,
-   "pts_total": 10.5,
-   "proj_week": 3.19,
-   "pct_owned": 7.72
+   "pct_owned": 8.21
   },
   {
    "id": 4431431,
@@ -3981,7 +3967,7 @@
    "proj_total": 7.9,
    "pts_total": 34.0,
    "proj_week": 2.63,
-   "pct_owned": 7.69
+   "pct_owned": 7.63
   },
   {
    "id": 4428850,
@@ -3995,7 +3981,21 @@
    "proj_total": 0.0,
    "pts_total": 41.5,
    "proj_week": 0.0,
-   "pct_owned": 7.57
+   "pct_owned": 7.54
+  },
+  {
+   "id": 4568024,
+   "name": "Josh Williams",
+   "pos": "RB",
+   "nfl_team": "TB",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 9.56,
+   "pts_total": 10.5,
+   "proj_week": 3.19,
+   "pct_owned": 7.46
   },
   {
    "id": 8439,
@@ -4009,7 +4009,7 @@
    "proj_total": 0.0,
    "pts_total": 141.0,
    "proj_week": 0.0,
-   "pct_owned": 7.49
+   "pct_owned": 7.45
   },
   {
    "id": 4363538,
@@ -4023,63 +4023,7 @@
    "proj_total": 22.9,
    "pts_total": 117.0,
    "proj_week": 7.63,
-   "pct_owned": 7.29
-  },
-  {
-   "id": 4242557,
-   "name": "Colby Parkinson",
-   "pos": "TE",
-   "nfl_team": "LAR",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 18.84,
-   "pts_total": 48.0,
-   "proj_week": 6.28,
-   "pct_owned": 7.06
-  },
-  {
-   "id": 3917792,
-   "name": "Daniel Jones",
-   "pos": "QB",
-   "nfl_team": "ATL",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 42.72,
-   "pts_total": 81.0,
-   "proj_week": 7.12,
-   "pct_owned": 6.64
-  },
-  {
-   "id": -16006,
-   "name": "Cowboys D/ST",
-   "pos": "D/ST",
-   "nfl_team": "DAL",
-   "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 14,
-   "proj_total": 9.46,
-   "pts_total": 17.0,
-   "proj_week": 0.56,
-   "pct_owned": 6.52
-  },
-  {
-   "id": 4430834,
-   "name": "Jalen McMillan",
-   "pos": "WR",
-   "nfl_team": "TB",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 11.87,
-   "pts_total": 12.5,
-   "proj_week": 3.96,
-   "pct_owned": 6.32
+   "pct_owned": 7.26
   },
   {
    "id": 4431353,
@@ -4093,7 +4037,63 @@
    "proj_total": 20.11,
    "pts_total": 26.0,
    "proj_week": 6.7,
-   "pct_owned": 6.13
+   "pct_owned": 7.2
+  },
+  {
+   "id": 4242557,
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "nfl_team": "LAR",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 18.84,
+   "pts_total": 48.0,
+   "proj_week": 6.28,
+   "pct_owned": 7.16
+  },
+  {
+   "id": 3917792,
+   "name": "Daniel Jones",
+   "pos": "QB",
+   "nfl_team": "ATL",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 42.72,
+   "pts_total": 81.0,
+   "proj_week": 7.12,
+   "pct_owned": 6.67
+  },
+  {
+   "id": -16006,
+   "name": "Cowboys D/ST",
+   "pos": "D/ST",
+   "nfl_team": "DAL",
+   "slot": "",
+   "injury_status": [],
+   "injured": false,
+   "bye": 14,
+   "proj_total": 9.46,
+   "pts_total": 17.0,
+   "proj_week": 0.56,
+   "pct_owned": 6.5
+  },
+  {
+   "id": 4430834,
+   "name": "Jalen McMillan",
+   "pos": "WR",
+   "nfl_team": "TB",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 11.87,
+   "pts_total": 12.5,
+   "proj_week": 3.96,
+   "pct_owned": 6.31
   },
   {
    "id": 4570037,
@@ -4107,7 +4107,7 @@
    "proj_total": 0.0,
    "pts_total": 14.5,
    "proj_week": 0.0,
-   "pct_owned": 6.03
+   "pct_owned": 6.02
   },
   {
    "id": 4715355,
@@ -4121,7 +4121,7 @@
    "proj_total": 11.18,
    "pts_total": 66.0,
    "proj_week": 5.59,
-   "pct_owned": 5.61
+   "pct_owned": 5.53
   },
   {
    "id": 4567156,
@@ -4135,7 +4135,7 @@
    "proj_total": 7.18,
    "pts_total": 67.0,
    "proj_week": 3.59,
-   "pct_owned": 5.52
+   "pct_owned": 5.44
   },
   {
    "id": 4430968,
@@ -4149,7 +4149,7 @@
    "proj_total": 5.49,
    "pts_total": 45.5,
    "proj_week": 2.74,
-   "pct_owned": 5.36
+   "pct_owned": 5.32
   },
   {
    "id": 4360939,
@@ -4163,49 +4163,7 @@
    "proj_total": 0.0,
    "pts_total": 60.5,
    "proj_week": 0.0,
-   "pct_owned": 5.35
-  },
-  {
-   "id": 2973405,
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "nfl_team": "CHI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 16.43,
-   "pts_total": 75.5,
-   "proj_week": 5.48,
-   "pct_owned": 5.15
-  },
-  {
-   "id": 4242512,
-   "name": "Malik Willis",
-   "pos": "QB",
-   "nfl_team": "MIA",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 41.73,
-   "pts_total": 108.0,
-   "proj_week": 6.96,
-   "pct_owned": 5.13
-  },
-  {
-   "id": 4831959,
-   "name": "Eli Raridon",
-   "pos": "TE",
-   "nfl_team": "NE",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 18.21,
-   "pts_total": 75.5,
-   "proj_week": 6.07,
-   "pct_owned": 5.01
+   "pct_owned": 5.3
   },
   {
    "id": 3124084,
@@ -4219,7 +4177,63 @@
    "proj_total": 25.46,
    "pts_total": 118.1,
    "proj_week": 8.49,
-   "pct_owned": 4.99
+   "pct_owned": 5.21
+  },
+  {
+   "id": 4426339,
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "nfl_team": "NO",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 8,
+   "proj_total": 16.39,
+   "pts_total": 54.5,
+   "proj_week": 8.2,
+   "pct_owned": 5.17
+  },
+  {
+   "id": 4242512,
+   "name": "Malik Willis",
+   "pos": "QB",
+   "nfl_team": "MIA",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 41.73,
+   "pts_total": 108.0,
+   "proj_week": 6.96,
+   "pct_owned": 5.15
+  },
+  {
+   "id": 2973405,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "nfl_team": "CHI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 16.43,
+   "pts_total": 75.5,
+   "proj_week": 5.48,
+   "pct_owned": 5.14
+  },
+  {
+   "id": 4831959,
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "nfl_team": "NE",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 18.21,
+   "pts_total": 75.5,
+   "proj_week": 6.07,
+   "pct_owned": 5.08
   },
   {
    "id": 4360423,
@@ -4233,20 +4247,6 @@
    "proj_total": 0.0,
    "pts_total": 110.0,
    "proj_week": 0.0,
-   "pct_owned": 4.86
-  },
-  {
-   "id": 3050478,
-   "name": "Jake Elliott",
-   "pos": "K",
-   "nfl_team": "PHI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 10,
-   "proj_total": 16.31,
-   "pts_total": 91.0,
-   "proj_week": 5.44,
    "pct_owned": 4.83
   },
   {
@@ -4261,7 +4261,21 @@
    "proj_total": 23.46,
    "pts_total": 115.4,
    "proj_week": 7.82,
-   "pct_owned": 4.83
+   "pct_owned": 4.82
+  },
+  {
+   "id": 3050478,
+   "name": "Jake Elliott",
+   "pos": "K",
+   "nfl_team": "PHI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 10,
+   "proj_total": 16.31,
+   "pts_total": 91.0,
+   "proj_week": 5.44,
+   "pct_owned": 4.81
   },
   {
    "id": 4367209,
@@ -4275,21 +4289,7 @@
    "proj_total": 16.4,
    "pts_total": 64.0,
    "proj_week": 5.47,
-   "pct_owned": 4.82
-  },
-  {
-   "id": -16011,
-   "name": "Colts D/ST",
-   "pos": "D/ST",
-   "nfl_team": "IND",
-   "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 13,
-   "proj_total": 13.87,
-   "pts_total": 56.0,
-   "proj_week": 0.82,
-   "pct_owned": 4.73
+   "pct_owned": 4.77
   },
   {
    "id": 4360516,
@@ -4303,21 +4303,21 @@
    "proj_total": 21.58,
    "pts_total": 37.5,
    "proj_week": 7.19,
-   "pct_owned": 4.64
+   "pct_owned": 4.71
   },
   {
-   "id": 4426339,
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "nfl_team": "NO",
+   "id": -16011,
+   "name": "Colts D/ST",
+   "pos": "D/ST",
+   "nfl_team": "IND",
    "slot": "",
-   "injury_status": "ACTIVE",
+   "injury_status": [],
    "injured": false,
-   "bye": 8,
-   "proj_total": 16.39,
-   "pts_total": 54.5,
-   "proj_week": 8.2,
-   "pct_owned": 4.63
+   "bye": 13,
+   "proj_total": 13.87,
+   "pts_total": 56.0,
+   "proj_week": 0.82,
+   "pct_owned": 4.68
   },
   {
    "id": 4686468,
@@ -4331,7 +4331,7 @@
    "proj_total": 9.94,
    "pts_total": 50.0,
    "proj_week": 3.31,
-   "pct_owned": 4.44
+   "pct_owned": 4.42
   },
   {
    "id": 4360238,
@@ -4345,7 +4345,7 @@
    "proj_total": 0.0,
    "pts_total": 24.5,
    "proj_week": 0.0,
-   "pct_owned": 4.44
+   "pct_owned": 4.41
   },
   {
    "id": 3925357,
@@ -4359,21 +4359,7 @@
    "proj_total": 11.32,
    "pts_total": 27.5,
    "proj_week": 3.77,
-   "pct_owned": 4.09
-  },
-  {
-   "id": 4427728,
-   "name": "Bam Knight",
-   "pos": "RB",
-   "nfl_team": "ARI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 14,
-   "proj_total": 1.79,
-   "pts_total": 30.0,
-   "proj_week": 0.6,
-   "pct_owned": 3.98
+   "pct_owned": 4.1
   },
   {
    "id": 4430802,
@@ -4387,7 +4373,21 @@
    "proj_total": 9.03,
    "pts_total": 60.0,
    "proj_week": 3.01,
-   "pct_owned": 3.98
+   "pct_owned": 3.96
+  },
+  {
+   "id": 4427728,
+   "name": "Bam Knight",
+   "pos": "RB",
+   "nfl_team": "ARI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 14,
+   "proj_total": 1.79,
+   "pts_total": 30.0,
+   "proj_week": 0.6,
+   "pct_owned": 3.91
   },
   {
    "id": 4870847,
@@ -4401,21 +4401,7 @@
    "proj_total": 20.64,
    "pts_total": 37.5,
    "proj_week": 6.88,
-   "pct_owned": 3.69
-  },
-  {
-   "id": 3116406,
-   "name": "Tyreek Hill",
-   "pos": "WR",
-   "nfl_team": "None",
-   "slot": "",
-   "injury_status": "SUSPENSION",
-   "injured": false,
-   "bye": null,
-   "proj_total": 0,
-   "pts_total": 0.0,
-   "proj_week": 0,
-   "pct_owned": 3.58
+   "pct_owned": 3.71
   },
   {
    "id": 4240391,
@@ -4429,21 +4415,21 @@
    "proj_total": 48.81,
    "pts_total": 60.0,
    "proj_week": 8.13,
-   "pct_owned": 3.56
+   "pct_owned": 3.71
   },
   {
-   "id": 16339,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "nfl_team": "LAR",
+   "id": 3116406,
+   "name": "Tyreek Hill",
+   "pos": "WR",
+   "nfl_team": "None",
    "slot": "",
-   "injury_status": "ACTIVE",
+   "injury_status": "SUSPENSION",
    "injured": false,
-   "bye": 11,
-   "proj_total": 23.58,
-   "pts_total": 66.3,
-   "proj_week": 7.86,
-   "pct_owned": 3.51
+   "bye": null,
+   "proj_total": 0,
+   "pts_total": 0.0,
+   "proj_week": 0,
+   "pct_owned": 3.55
   },
   {
    "id": 4808766,
@@ -4457,7 +4443,7 @@
    "proj_total": 16.28,
    "pts_total": 68.0,
    "proj_week": 5.43,
-   "pct_owned": 3.48
+   "pct_owned": 3.45
   },
   {
    "id": 4599739,
@@ -4471,7 +4457,21 @@
    "proj_total": 0.0,
    "pts_total": 32.5,
    "proj_week": 0.0,
-   "pct_owned": 3.39
+   "pct_owned": 3.38
+  },
+  {
+   "id": 16339,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "nfl_team": "LAR",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 23.58,
+   "pts_total": 66.3,
+   "proj_week": 7.86,
+   "pct_owned": 3.38
   },
   {
    "id": 4685504,
@@ -4485,7 +4485,7 @@
    "proj_total": 2.47,
    "pts_total": 18.5,
    "proj_week": 0.82,
-   "pct_owned": 3.19
+   "pct_owned": 3.1
   },
   {
    "id": 4360797,
@@ -4499,10 +4499,55 @@
    "proj_total": 4.75,
    "pts_total": 21.0,
    "proj_week": 1.58,
-   "pct_owned": 3.06
+   "pct_owned": 3.04
   }
  ],
  "recent_activity": [
+  {
+   "date": 1798101148234,
+   "actions": [
+    {
+     "team": "Congrats On Your Automatic Win ",
+     "action": "WAIVER ADDED",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "team": "Congrats On Your Automatic Win ",
+     "action": "DROPPED",
+     "player": "Ryan Flournoy"
+    }
+   ]
+  },
+  {
+   "date": 1798101148234,
+   "actions": [
+    {
+     "team": "I'm Going Half On a Sack",
+     "action": "DROPPED",
+     "player": "Anthony Richardson Sr."
+    },
+    {
+     "team": "I'm Going Half On a Sack",
+     "action": "WAIVER ADDED",
+     "player": "Fernando Mendoza"
+    }
+   ]
+  },
+  {
+   "date": 1798101148234,
+   "actions": [
+    {
+     "team": "Congrats On Your Automatic Win ",
+     "action": "WAIVER ADDED",
+     "player": "Elic Ayomanor"
+    },
+    {
+     "team": "Congrats On Your Automatic Win ",
+     "action": "DROPPED",
+     "player": "Malachi Fields"
+    }
+   ]
+  },
   {
    "date": 1797785909947,
    "actions": [
@@ -4830,51 +4875,6 @@
      "team": "Inglorious Staffords",
      "action": "DROPPED",
      "player": "Chris Rodriguez Jr."
-    }
-   ]
-  },
-  {
-   "date": 1796890830781,
-   "actions": [
-    {
-     "team": "i'd have a dart",
-     "action": "DROPPED",
-     "player": "Packers D/ST"
-    },
-    {
-     "team": "i'd have a dart",
-     "action": "WAIVER ADDED",
-     "player": "Tucker Kraft"
-    }
-   ]
-  },
-  {
-   "date": 1796890830781,
-   "actions": [
-    {
-     "team": "I'm Going Half On a Sack",
-     "action": "WAIVER ADDED",
-     "player": "Sione Vaki"
-    },
-    {
-     "team": "I'm Going Half On a Sack",
-     "action": "DROPPED",
-     "player": "Samaje Perine"
-    }
-   ]
-  },
-  {
-   "date": 1796890830781,
-   "actions": [
-    {
-     "team": "Inglorious Staffords",
-     "action": "DROPPED",
-     "player": "Josh Cameron"
-    },
-    {
-     "team": "Inglorious Staffords",
-     "action": "WAIVER ADDED",
-     "player": "Pat Bryant"
     }
    ]
   }
