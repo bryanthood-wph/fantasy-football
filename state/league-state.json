@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:31:11.264773+00:00",
+ "generated_at": "2026-12-27T10:30:54.680087+00:00",
  "league_id": 1594445542,
  "season": 2026,
  "current_week": 16,
@@ -32,7 +32,7 @@
      "injured": false,
      "bye": 6,
      "proj_total": 49.38,
-     "pts_total": 232.0,
+     "pts_total": 233.5,
      "proj_week": 16.46,
      "pct_owned": 99.93
     },
@@ -102,9 +102,9 @@
      "injured": false,
      "bye": 7,
      "proj_total": 46.71,
-     "pts_total": 177.0,
+     "pts_total": 189.0,
      "proj_week": 7.79,
-     "pct_owned": 88.14
+     "pct_owned": 88.09
     },
     {
      "id": 16737,
@@ -118,7 +118,7 @@
      "proj_total": 22.97,
      "pts_total": 116.5,
      "proj_week": 11.48,
-     "pct_owned": 91.81
+     "pct_owned": 91.68
     },
     {
      "id": 4430027,
@@ -132,7 +132,7 @@
      "proj_total": 23.01,
      "pts_total": 103.0,
      "proj_week": 7.67,
-     "pct_owned": 94.7
+     "pct_owned": 94.67
     },
     {
      "id": -16026,
@@ -160,7 +160,7 @@
      "proj_total": 31.73,
      "pts_total": 162.5,
      "proj_week": 10.58,
-     "pct_owned": 93.61
+     "pct_owned": 93.64
     },
     {
      "id": 4426385,
@@ -202,7 +202,7 @@
      "proj_total": 13.68,
      "pts_total": 123.5,
      "proj_week": 4.56,
-     "pct_owned": 61.73
+     "pct_owned": 61.5
     },
     {
      "id": 4696044,
@@ -216,7 +216,7 @@
      "proj_total": 16.31,
      "pts_total": 69.0,
      "proj_week": 5.44,
-     "pct_owned": 30.66
+     "pct_owned": 30.62
     },
     {
      "id": 4429025,
@@ -230,7 +230,7 @@
      "proj_total": 19.51,
      "pts_total": 70.5,
      "proj_week": 6.5,
-     "pct_owned": 24.42
+     "pct_owned": 24.44
     },
     {
      "id": 2473037,
@@ -285,7 +285,7 @@
      "proj_total": 44.92,
      "pts_total": 181.0,
      "proj_week": 14.97,
-     "pct_owned": 98.89
+     "pct_owned": 98.91
     },
     {
      "id": 4595348,
@@ -299,7 +299,7 @@
      "proj_total": 37.9,
      "pts_total": 159.0,
      "proj_week": 12.63,
-     "pct_owned": 98.64
+     "pct_owned": 98.66
     },
     {
      "id": 4432620,
@@ -313,7 +313,7 @@
      "proj_total": 38.98,
      "pts_total": 135.5,
      "proj_week": 12.99,
-     "pct_owned": 96.69
+     "pct_owned": 96.73
     },
     {
      "id": 4047365,
@@ -341,7 +341,7 @@
      "proj_total": 34.69,
      "pts_total": 164.5,
      "proj_week": 11.56,
-     "pct_owned": 97.61
+     "pct_owned": 97.62
     },
     {
      "id": 4429096,
@@ -367,9 +367,9 @@
      "injured": false,
      "bye": 6,
      "proj_total": 19.42,
-     "pts_total": 145.0,
+     "pts_total": 152.0,
      "proj_week": 1.14,
-     "pct_owned": 93.07
+     "pct_owned": 93.08
     },
     {
      "id": 4432577,
@@ -411,7 +411,7 @@
      "proj_total": 27.04,
      "pts_total": 109.5,
      "proj_week": 9.01,
-     "pct_owned": 80.99
+     "pct_owned": 80.98
     },
     {
      "id": 4571557,
@@ -423,7 +423,7 @@
      "injured": false,
      "bye": 13,
      "proj_total": 28.21,
-     "pts_total": 143.6,
+     "pts_total": 144.6,
      "proj_week": 9.4,
      "pct_owned": 67.74
     },
@@ -439,7 +439,7 @@
      "proj_total": 24.37,
      "pts_total": 43.5,
      "proj_week": 8.12,
-     "pct_owned": 25.32
+     "pct_owned": 25.49
     },
     {
      "id": -16027,
@@ -453,7 +453,7 @@
      "proj_total": 16.14,
      "pts_total": 113.0,
      "proj_week": 0.95,
-     "pct_owned": 68.41
+     "pct_owned": 68.64
     },
     {
      "id": 5220680,
@@ -467,7 +467,7 @@
      "proj_total": 24.86,
      "pts_total": 79.0,
      "proj_week": 8.29,
-     "pct_owned": 15.95
+     "pct_owned": 15.97
     },
     {
      "id": 4837248,
@@ -481,7 +481,7 @@
      "proj_total": 53.28,
      "pts_total": 83.0,
      "proj_week": 8.88,
-     "pct_owned": 64.51
+     "pct_owned": 64.76
     }
    ]
   },
@@ -536,7 +536,7 @@
      "proj_total": 33.51,
      "pts_total": 86.0,
      "proj_week": 11.17,
-     "pct_owned": 92.81
+     "pct_owned": 92.79
     },
     {
      "id": 4430878,
@@ -578,7 +578,7 @@
      "proj_total": 44.8,
      "pts_total": 163.0,
      "proj_week": 14.93,
-     "pct_owned": 95.48
+     "pct_owned": 95.55
     },
     {
      "id": 3915511,
@@ -590,7 +590,7 @@
      "injured": false,
      "bye": 6,
      "proj_total": 57.92,
-     "pts_total": 315.0,
+     "pts_total": 324.0,
      "proj_week": 9.65,
      "pct_owned": 99.32
     },
@@ -620,7 +620,7 @@
      "proj_total": 22.45,
      "pts_total": 121.0,
      "proj_week": 1.32,
-     "pct_owned": 84.42
+     "pct_owned": 84.32
     },
     {
      "id": 4385690,
@@ -648,7 +648,7 @@
      "proj_total": 49.87,
      "pts_total": 262.0,
      "proj_week": 8.31,
-     "pct_owned": 76.39
+     "pct_owned": 76.35
     },
     {
      "id": 4373678,
@@ -676,7 +676,7 @@
      "proj_total": 33.17,
      "pts_total": 153.5,
      "proj_week": 11.06,
-     "pct_owned": 94.96
+     "pct_owned": 94.97
     },
     {
      "id": 3042519,
@@ -688,9 +688,9 @@
      "injured": false,
      "bye": 6,
      "proj_total": 28.54,
-     "pts_total": 132.0,
+     "pts_total": 142.5,
      "proj_week": 9.51,
-     "pct_owned": 82.68
+     "pct_owned": 82.67
     },
     {
      "id": 2576336,
@@ -704,7 +704,7 @@
      "proj_total": 0.12,
      "pts_total": 23.0,
      "proj_week": 0.04,
-     "pct_owned": 5.8
+     "pct_owned": 5.77
     },
     {
      "id": 4360739,
@@ -745,7 +745,7 @@
      "proj_total": 34.53,
      "pts_total": 230.5,
      "proj_week": 17.26,
-     "pct_owned": 99.76
+     "pct_owned": 99.75
     },
     {
      "id": 4258173,
@@ -773,7 +773,7 @@
      "proj_total": 37.3,
      "pts_total": 162.0,
      "proj_week": 12.43,
-     "pct_owned": 98.11
+     "pct_owned": 98.12
     },
     {
      "id": 4596448,
@@ -787,7 +787,7 @@
      "proj_total": 33.58,
      "pts_total": 211.0,
      "proj_week": 16.79,
-     "pct_owned": 92.6
+     "pct_owned": 92.46
     },
     {
      "id": 4431459,
@@ -799,7 +799,7 @@
      "injured": false,
      "bye": 13,
      "proj_total": 21.56,
-     "pts_total": 92.0,
+     "pts_total": 104.5,
      "proj_week": 7.19,
      "pct_owned": 92.06
     },
@@ -857,7 +857,7 @@
      "proj_total": 50.05,
      "pts_total": 212.0,
      "proj_week": 8.34,
-     "pct_owned": 91.43
+     "pct_owned": 91.45
     },
     {
      "id": -16025,
@@ -871,7 +871,7 @@
      "proj_total": 24.05,
      "pts_total": 123.0,
      "proj_week": 1.41,
-     "pct_owned": 76.88
+     "pct_owned": 76.76
     },
     {
      "id": 4688813,
@@ -885,7 +885,7 @@
      "proj_total": 21.06,
      "pts_total": 89.5,
      "proj_week": 7.02,
-     "pct_owned": 72.29
+     "pct_owned": 72.17
     },
     {
      "id": 4600981,
@@ -927,7 +927,7 @@
      "proj_total": 22.39,
      "pts_total": 42.5,
      "proj_week": 7.46,
-     "pct_owned": 85.14
+     "pct_owned": 85.46
     },
     {
      "id": 4689936,
@@ -941,7 +941,7 @@
      "proj_total": 27.92,
      "pts_total": 127.0,
      "proj_week": 9.31,
-     "pct_owned": 73.94
+     "pct_owned": 73.93
     },
     {
      "id": 4241474,
@@ -955,7 +955,7 @@
      "proj_total": 22.74,
      "pts_total": 52.5,
      "proj_week": 7.58,
-     "pct_owned": 38.16
+     "pct_owned": 40.23
     }
    ]
   },
@@ -996,7 +996,7 @@
      "proj_total": 0.0,
      "pts_total": 15.5,
      "proj_week": 0.0,
-     "pct_owned": 58.14
+     "pct_owned": 58.03
     },
     {
      "id": 4361307,
@@ -1052,7 +1052,7 @@
      "proj_total": 49.23,
      "pts_total": 192.5,
      "proj_week": 16.41,
-     "pct_owned": 97.09
+     "pct_owned": 97.15
     },
     {
      "id": 3916433,
@@ -1066,7 +1066,7 @@
      "proj_total": 25.56,
      "pts_total": 113.5,
      "proj_week": 8.52,
-     "pct_owned": 80.8
+     "pct_owned": 80.81
     },
     {
      "id": 2976212,
@@ -1078,9 +1078,9 @@
      "injured": false,
      "bye": 7,
      "proj_total": 26.21,
-     "pts_total": 124.5,
+     "pts_total": 125.0,
      "proj_week": 8.74,
-     "pct_owned": 85.56
+     "pct_owned": 85.54
     },
     {
      "id": 4832800,
@@ -1108,7 +1108,7 @@
      "proj_total": 34.35,
      "pts_total": 108.0,
      "proj_week": 11.45,
-     "pct_owned": 82.92
+     "pct_owned": 82.95
     },
     {
      "id": 17372,
@@ -1122,7 +1122,7 @@
      "proj_total": 29.23,
      "pts_total": 125.8,
      "proj_week": 9.74,
-     "pct_owned": 48.26
+     "pct_owned": 48.3
     },
     {
      "id": 4612826,
@@ -1136,7 +1136,7 @@
      "proj_total": 29.97,
      "pts_total": 93.5,
      "proj_week": 9.99,
-     "pct_owned": 88.32
+     "pct_owned": 88.38
     },
     {
      "id": 4038441,
@@ -1150,7 +1150,7 @@
      "proj_total": 24.53,
      "pts_total": 96.0,
      "proj_week": 8.18,
-     "pct_owned": 42.79
+     "pct_owned": 42.8
     },
     {
      "id": 4572680,
@@ -1164,7 +1164,7 @@
      "proj_total": 0.0,
      "pts_total": 78.0,
      "proj_week": 0.0,
-     "pct_owned": 52.16
+     "pct_owned": 52.15
     },
     {
      "id": 4688380,
@@ -1178,7 +1178,7 @@
      "proj_total": 50.03,
      "pts_total": 220.0,
      "proj_week": 8.34,
-     "pct_owned": 70.01
+     "pct_owned": 70.09
     },
     {
      "id": -16020,
@@ -1192,7 +1192,7 @@
      "proj_total": 16.34,
      "pts_total": 79.0,
      "proj_week": 0.96,
-     "pct_owned": 27.87
+     "pct_owned": 27.81
     }
    ]
   },
@@ -1217,7 +1217,7 @@
      "injured": false,
      "bye": 6,
      "proj_total": 47.57,
-     "pts_total": 169.5,
+     "pts_total": 177.5,
      "proj_week": 15.86,
      "pct_owned": 99.85
     },
@@ -1273,7 +1273,7 @@
      "injured": false,
      "bye": 6,
      "proj_total": 32.72,
-     "pts_total": 175.0,
+     "pts_total": 181.5,
      "proj_week": 10.91,
      "pct_owned": 98.39
     },
@@ -1289,7 +1289,7 @@
      "proj_total": 42.48,
      "pts_total": 165.5,
      "proj_week": 21.24,
-     "pct_owned": 91.6
+     "pct_owned": 91.61
     },
     {
      "id": 3121023,
@@ -1329,9 +1329,9 @@
      "injured": false,
      "bye": 7,
      "proj_total": 31.39,
-     "pts_total": 92.5,
+     "pts_total": 112.0,
      "proj_week": 10.46,
-     "pct_owned": 72.94
+     "pct_owned": 72.88
     },
     {
      "id": 3126486,
@@ -1345,7 +1345,7 @@
      "proj_total": 24.09,
      "pts_total": 109.0,
      "proj_week": 12.04,
-     "pct_owned": 82.56
+     "pct_owned": 82.35
     },
     {
      "id": 4695883,
@@ -1359,7 +1359,7 @@
      "proj_total": 19.95,
      "pts_total": 113.5,
      "proj_week": 9.97,
-     "pct_owned": 80.44
+     "pct_owned": 80.23
     },
     {
      "id": 4360248,
@@ -1373,7 +1373,7 @@
      "proj_total": 19.4,
      "pts_total": 86.5,
      "proj_week": 6.47,
-     "pct_owned": 71.45
+     "pct_owned": 71.51
     },
     {
      "id": 3917232,
@@ -1401,7 +1401,7 @@
      "proj_total": 19.83,
      "pts_total": 75.5,
      "proj_week": 6.61,
-     "pct_owned": 34.98
+     "pct_owned": 34.88
     },
     {
      "id": -16007,
@@ -1429,7 +1429,7 @@
      "proj_total": 24.13,
      "pts_total": 89.5,
      "proj_week": 8.04,
-     "pct_owned": 38.32
+     "pct_owned": 38.26
     }
    ]
   },
@@ -1470,7 +1470,7 @@
      "proj_total": 35.48,
      "pts_total": 122.0,
      "proj_week": 11.83,
-     "pct_owned": 92.91
+     "pct_owned": 92.92
     },
     {
      "id": 4685472,
@@ -1484,7 +1484,7 @@
      "proj_total": 36.11,
      "pts_total": 195.0,
      "proj_week": 12.04,
-     "pct_owned": 98.04
+     "pct_owned": 98.05
     },
     {
      "id": 4432773,
@@ -1498,7 +1498,7 @@
      "proj_total": 11.29,
      "pts_total": 40.0,
      "proj_week": 3.76,
-     "pct_owned": 29.78
+     "pct_owned": 29.75
     },
     {
      "id": 4431611,
@@ -1526,7 +1526,7 @@
      "proj_total": 25.67,
      "pts_total": 112.5,
      "proj_week": 8.56,
-     "pct_owned": 78.13
+     "pct_owned": 78.12
     },
     {
      "id": 15847,
@@ -1554,7 +1554,7 @@
      "proj_total": 17.17,
      "pts_total": 104.5,
      "proj_week": 5.72,
-     "pct_owned": 32.87
+     "pct_owned": 32.78
     },
     {
      "id": 4430539,
@@ -1568,7 +1568,7 @@
      "proj_total": 14.49,
      "pts_total": 73.0,
      "proj_week": 4.83,
-     "pct_owned": 37.79
+     "pct_owned": 37.71
     },
     {
      "id": 3054850,
@@ -1582,7 +1582,7 @@
      "proj_total": 9.81,
      "pts_total": 79.5,
      "proj_week": 3.27,
-     "pct_owned": 34.4
+     "pct_owned": 34.31
     },
     {
      "id": 4685702,
@@ -1596,7 +1596,7 @@
      "proj_total": 36.26,
      "pts_total": 102.5,
      "proj_week": 12.09,
-     "pct_owned": 89.74
+     "pct_owned": 89.73
     },
     {
      "id": 4373626,
@@ -1610,7 +1610,7 @@
      "proj_total": 22.7,
      "pts_total": 115.0,
      "proj_week": 7.57,
-     "pct_owned": 63.62
+     "pct_owned": 63.51
     },
     {
      "id": 4366031,
@@ -1652,7 +1652,7 @@
      "proj_total": 37.16,
      "pts_total": 148.9,
      "proj_week": 12.39,
-     "pct_owned": 77.47
+     "pct_owned": 77.57
     },
     {
      "id": -16029,
@@ -1666,7 +1666,7 @@
      "proj_total": 16.51,
      "pts_total": 53.0,
      "proj_week": 0.97,
-     "pct_owned": 16.63
+     "pct_owned": 16.65
     }
    ]
   },
@@ -1721,7 +1721,7 @@
      "proj_total": 24.62,
      "pts_total": 160.0,
      "proj_week": 12.31,
-     "pct_owned": 97.76
+     "pct_owned": 97.64
     },
     {
      "id": 4567750,
@@ -1735,7 +1735,7 @@
      "proj_total": 22.85,
      "pts_total": 93.0,
      "proj_week": 7.62,
-     "pct_owned": 88.38
+     "pct_owned": 88.32
     },
     {
      "id": 4569987,
@@ -1749,7 +1749,7 @@
      "proj_total": 36.07,
      "pts_total": 154.5,
      "proj_week": 12.02,
-     "pct_owned": 93.53
+     "pct_owned": 93.52
     },
     {
      "id": 4871023,
@@ -1763,7 +1763,7 @@
      "proj_total": 25.4,
      "pts_total": 136.5,
      "proj_week": 12.7,
-     "pct_owned": 91.39
+     "pct_owned": 91.27
     },
     {
      "id": 4428331,
@@ -1777,7 +1777,7 @@
      "proj_total": 21.6,
      "pts_total": 82.5,
      "proj_week": 7.2,
-     "pct_owned": 88.41
+     "pct_owned": 88.33
     },
     {
      "id": 3139477,
@@ -1791,7 +1791,7 @@
      "proj_total": 50.63,
      "pts_total": 229.0,
      "proj_week": 8.44,
-     "pct_owned": 91.02
+     "pct_owned": 90.97
     },
     {
      "id": 2971573,
@@ -1817,7 +1817,7 @@
      "injured": false,
      "bye": 6,
      "proj_total": 27.01,
-     "pts_total": 113.5,
+     "pts_total": 119.5,
      "proj_week": 9.0,
      "pct_owned": 91.51
     },
@@ -1845,9 +1845,9 @@
      "injured": false,
      "bye": 6,
      "proj_total": 42.48,
-     "pts_total": 240.0,
+     "pts_total": 253.0,
      "proj_week": 7.08,
-     "pct_owned": 62.8
+     "pct_owned": 62.77
     },
     {
      "id": -16028,
@@ -1859,9 +1859,9 @@
      "injured": false,
      "bye": 7,
      "proj_total": 16.72,
-     "pts_total": 81.0,
+     "pts_total": 90.0,
      "proj_week": 0.98,
-     "pct_owned": 23.67
+     "pct_owned": 23.6
     },
     {
      "id": -16005,
@@ -1875,7 +1875,7 @@
      "proj_total": 18.36,
      "pts_total": 90.0,
      "proj_week": 1.08,
-     "pct_owned": 59.92
+     "pct_owned": 59.9
     },
     {
      "id": 4883647,
@@ -1889,7 +1889,7 @@
      "proj_total": 22.24,
      "pts_total": 82.5,
      "proj_week": 7.41,
-     "pct_owned": 44.19
+     "pct_owned": 45.12
     },
     {
      "id": 4887558,
@@ -1942,7 +1942,7 @@
      "injured": false,
      "bye": 13,
      "proj_total": 40.99,
-     "pts_total": 213.5,
+     "pts_total": 216.5,
      "proj_week": 13.66,
      "pct_owned": 99.37
     },
@@ -2014,7 +2014,7 @@
      "proj_total": 23.81,
      "pts_total": 53.5,
      "proj_week": 7.94,
-     "pct_owned": 55.97
+     "pct_owned": 56.02
     },
     {
      "id": 4426338,
@@ -2056,7 +2056,7 @@
      "proj_total": 58.6,
      "pts_total": 298.0,
      "proj_week": 19.53,
-     "pct_owned": 99.2
+     "pct_owned": 99.22
     },
     {
      "id": 2577417,
@@ -2070,7 +2070,7 @@
      "proj_total": 57.51,
      "pts_total": 286.0,
      "proj_week": 9.59,
-     "pct_owned": 93.88
+     "pct_owned": 93.87
     },
     {
      "id": 4567104,
@@ -2082,9 +2082,9 @@
      "injured": false,
      "bye": 6,
      "proj_total": 27.94,
-     "pts_total": 139.3,
+     "pts_total": 145.8,
      "proj_week": 9.31,
-     "pct_owned": 83.73
+     "pct_owned": 83.71
     },
     {
      "id": 4427095,
@@ -2098,7 +2098,7 @@
      "proj_total": 17.47,
      "pts_total": 98.0,
      "proj_week": 5.82,
-     "pct_owned": 32.62
+     "pct_owned": 32.52
     },
     {
      "id": 4360569,
@@ -2110,9 +2110,9 @@
      "injured": false,
      "bye": 6,
      "proj_total": 23.24,
-     "pts_total": 66.0,
+     "pts_total": 73.0,
      "proj_week": 7.75,
-     "pct_owned": 59.03
+     "pct_owned": 58.98
     },
     {
      "id": -16012,
@@ -2126,7 +2126,7 @@
      "proj_total": 21.33,
      "pts_total": 96.0,
      "proj_week": 1.25,
-     "pct_owned": 60.98
+     "pct_owned": 60.67
     },
     {
      "id": -16018,
@@ -2140,7 +2140,7 @@
      "proj_total": 16.82,
      "pts_total": 55.0,
      "proj_week": 0.99,
-     "pct_owned": 50.61
+     "pct_owned": 51.02
     }
    ]
   },
@@ -2195,7 +2195,7 @@
      "proj_total": 12.79,
      "pts_total": 65.5,
      "proj_week": 4.26,
-     "pct_owned": 45.99
+     "pct_owned": 45.92
     },
     {
      "id": 5083076,
@@ -2223,7 +2223,7 @@
      "proj_total": 38.16,
      "pts_total": 78.0,
      "proj_week": 12.72,
-     "pct_owned": 88.99
+     "pct_owned": 89.02
     },
     {
      "id": 4701936,
@@ -2251,7 +2251,7 @@
      "proj_total": 17.45,
      "pts_total": 90.0,
      "proj_week": 1.03,
-     "pct_owned": 59.04
+     "pct_owned": 59.2
     },
     {
      "id": 4429059,
@@ -2293,7 +2293,7 @@
      "proj_total": 30.28,
      "pts_total": 147.7,
      "proj_week": 10.09,
-     "pct_owned": 52.54
+     "pct_owned": 52.77
     },
     {
      "id": 4702555,
@@ -2321,7 +2321,7 @@
      "proj_total": 49.77,
      "pts_total": 243.0,
      "proj_week": 8.3,
-     "pct_owned": 91.06
+     "pct_owned": 91.03
     },
     {
      "id": 4047650,
@@ -2335,7 +2335,7 @@
      "proj_total": 25.83,
      "pts_total": 110.0,
      "proj_week": 8.61,
-     "pct_owned": 83.66
+     "pct_owned": 83.63
     },
     {
      "id": 4361432,
@@ -2349,7 +2349,7 @@
      "proj_total": 20.8,
      "pts_total": 61.0,
      "proj_week": 6.93,
-     "pct_owned": 34.85
+     "pct_owned": 34.78
     },
     {
      "id": 4685247,
@@ -2363,7 +2363,7 @@
      "proj_total": 28.69,
      "pts_total": 133.0,
      "proj_week": 9.56,
-     "pct_owned": 68.15
+     "pct_owned": 68.18
     },
     {
      "id": 4686728,
@@ -2377,7 +2377,7 @@
      "proj_total": 18.42,
      "pts_total": 58.0,
      "proj_week": 6.14,
-     "pct_owned": 25.09
+     "pct_owned": 25.47
     }
    ]
   }
@@ -2441,7 +2441,7 @@
    "proj_total": 26.49,
    "pts_total": 116.3,
    "proj_week": 8.83,
-   "pct_owned": 80.8
+   "pct_owned": 80.71
   },
   {
    "id": 4870808,
@@ -2455,7 +2455,7 @@
    "proj_total": 23.61,
    "pts_total": 44.5,
    "proj_week": 7.87,
-   "pct_owned": 79.79
+   "pct_owned": 79.69
   },
   {
    "id": 4372016,
@@ -2481,9 +2481,9 @@
    "injured": false,
    "bye": 6,
    "proj_total": 26.26,
-   "pts_total": 74.5,
+   "pts_total": 79.0,
    "proj_week": 8.75,
-   "pct_owned": 68.87
+   "pct_owned": 68.94
   },
   {
    "id": 3916387,
@@ -2497,7 +2497,7 @@
    "proj_total": 0.0,
    "pts_total": 76.0,
    "proj_week": 0.0,
-   "pct_owned": 65.38
+   "pct_owned": 65.28
   },
   {
    "id": -16014,
@@ -2525,7 +2525,7 @@
    "proj_total": 22.26,
    "pts_total": 101.0,
    "proj_week": 1.31,
-   "pct_owned": 59.65
+   "pct_owned": 59.49
   },
   {
    "id": 4431452,
@@ -2539,7 +2539,7 @@
    "proj_total": 0.0,
    "pts_total": 170.0,
    "proj_week": 0.0,
-   "pct_owned": 56.6
+   "pct_owned": 56.5
   },
   {
    "id": 4362081,
@@ -2553,7 +2553,21 @@
    "proj_total": 24.08,
    "pts_total": 104.6,
    "proj_week": 8.03,
-   "pct_owned": 55.37
+   "pct_owned": 55.3
+  },
+  {
+   "id": 15818,
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "nfl_team": "SF",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 8,
+   "proj_total": 20.93,
+   "pts_total": 97.0,
+   "proj_week": 6.98,
+   "pct_owned": 49.5
   },
   {
    "id": 4035538,
@@ -2584,20 +2598,6 @@
    "pct_owned": 49.09
   },
   {
-   "id": 15818,
-   "name": "Keenan Allen",
-   "pos": "WR",
-   "nfl_team": "SF",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 8,
-   "proj_total": 20.93,
-   "pts_total": 97.0,
-   "proj_week": 6.98,
-   "pct_owned": 48.86
-  },
-  {
    "id": 3046439,
    "name": "Hunter Henry",
    "pos": "TE",
@@ -2609,7 +2609,7 @@
    "proj_total": 18.36,
    "pts_total": 97.5,
    "proj_week": 6.12,
-   "pct_owned": 47.92
+   "pct_owned": 47.91
   },
   {
    "id": 4576297,
@@ -2626,20 +2626,6 @@
    "pct_owned": 47.89
   },
   {
-   "id": 4360635,
-   "name": "Chig Okonkwo",
-   "pos": "TE",
-   "nfl_team": "WSH",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 7,
-   "proj_total": 16.84,
-   "pts_total": 51.5,
-   "proj_week": 5.61,
-   "pct_owned": 47.27
-  },
-  {
    "id": -16002,
    "name": "Bills D/ST",
    "pos": "D/ST",
@@ -2654,6 +2640,20 @@
    "pct_owned": 47.21
   },
   {
+   "id": 4360635,
+   "name": "Chig Okonkwo",
+   "pos": "TE",
+   "nfl_team": "WSH",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 7,
+   "proj_total": 16.84,
+   "pts_total": 54.5,
+   "proj_week": 5.61,
+   "pct_owned": 47.17
+  },
+  {
    "id": 4429084,
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
@@ -2663,7 +2663,7 @@
    "injured": false,
    "bye": 13,
    "proj_total": 43.82,
-   "pts_total": 67.5,
+   "pts_total": 73.5,
    "proj_week": 7.3,
    "pct_owned": 45.52
   },
@@ -2679,7 +2679,7 @@
    "proj_total": 21.23,
    "pts_total": 59.0,
    "proj_week": 7.08,
-   "pct_owned": 44.82
+   "pct_owned": 44.68
   },
   {
    "id": 4241985,
@@ -2693,7 +2693,7 @@
    "proj_total": 17.02,
    "pts_total": 67.0,
    "proj_week": 5.67,
-   "pct_owned": 43.75
+   "pct_owned": 43.76
   },
   {
    "id": 3116365,
@@ -2707,7 +2707,7 @@
    "proj_total": 10.16,
    "pts_total": 58.0,
    "proj_week": 3.39,
-   "pct_owned": 42.64
+   "pct_owned": 42.58
   },
   {
    "id": 4038941,
@@ -2721,7 +2721,7 @@
    "proj_total": 43.8,
    "pts_total": 167.0,
    "proj_week": 7.3,
-   "pct_owned": 41.62
+   "pct_owned": 41.75
   },
   {
    "id": 4243331,
@@ -2735,7 +2735,7 @@
    "proj_total": 18.75,
    "pts_total": 65.0,
    "proj_week": 6.25,
-   "pct_owned": 40.94
+   "pct_owned": 40.75
   },
   {
    "id": 4880281,
@@ -2749,7 +2749,7 @@
    "proj_total": 18.32,
    "pts_total": 40.0,
    "proj_week": 6.11,
-   "pct_owned": 40.77
+   "pct_owned": 40.66
   },
   {
    "id": -16033,
@@ -2763,7 +2763,7 @@
    "proj_total": 18.7,
    "pts_total": 75.0,
    "proj_week": 1.1,
-   "pct_owned": 40.38
+   "pct_owned": 40.45
   },
   {
    "id": 4432710,
@@ -2777,7 +2777,7 @@
    "proj_total": 4.62,
    "pts_total": 26.5,
    "proj_week": 2.31,
-   "pct_owned": 38.22
+   "pct_owned": 38.17
   },
   {
    "id": 4371733,
@@ -2791,7 +2791,7 @@
    "proj_total": 0.0,
    "pts_total": 61.5,
    "proj_week": 0.0,
-   "pct_owned": 38.03
+   "pct_owned": 37.96
   },
   {
    "id": 4428718,
@@ -2805,7 +2805,7 @@
    "proj_total": 20.7,
    "pts_total": 123.0,
    "proj_week": 6.9,
-   "pct_owned": 37.68
+   "pct_owned": 37.81
   },
   {
    "id": 3116389,
@@ -2817,7 +2817,7 @@
    "injured": false,
    "bye": 6,
    "proj_total": 25.55,
-   "pts_total": 92.0,
+   "pts_total": 100.0,
    "proj_week": 8.52,
    "pct_owned": 37.53
   },
@@ -2836,6 +2836,20 @@
    "pct_owned": 37.51
   },
   {
+   "id": 4697815,
+   "name": "Rachaad White",
+   "pos": "RB",
+   "nfl_team": "WSH",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 7,
+   "proj_total": 6.3,
+   "pts_total": 70.0,
+   "proj_week": 2.1,
+   "pct_owned": 37.23
+  },
+  {
    "id": 4361411,
    "name": "Pat Freiermuth",
    "pos": "TE",
@@ -2847,21 +2861,7 @@
    "proj_total": 10.54,
    "pts_total": 103.0,
    "proj_week": 5.27,
-   "pct_owned": 37.43
-  },
-  {
-   "id": 4697815,
-   "name": "Rachaad White",
-   "pos": "RB",
-   "nfl_team": "WSH",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 7,
-   "proj_total": 6.3,
-   "pts_total": 67.5,
-   "proj_week": 2.1,
-   "pct_owned": 37.26
+   "pct_owned": 36.9
   },
   {
    "id": -16009,
@@ -2917,7 +2917,7 @@
    "proj_total": 44.53,
    "pts_total": 128.0,
    "proj_week": 7.42,
-   "pct_owned": 34.72
+   "pct_owned": 34.65
   },
   {
    "id": 3929645,
@@ -2931,7 +2931,7 @@
    "proj_total": 22.22,
    "pts_total": 82.5,
    "proj_week": 7.41,
-   "pct_owned": 34.29
+   "pct_owned": 34.42
   },
   {
    "id": -16021,
@@ -2959,7 +2959,7 @@
    "proj_total": 10.68,
    "pts_total": 49.5,
    "proj_week": 3.56,
-   "pct_owned": 31.89
+   "pct_owned": 31.85
   },
   {
    "id": 4360078,
@@ -2987,7 +2987,7 @@
    "proj_total": 24.98,
    "pts_total": 81.9,
    "proj_week": 8.33,
-   "pct_owned": 29.73
+   "pct_owned": 29.71
   },
   {
    "id": 4360761,
@@ -3001,7 +3001,7 @@
    "proj_total": 0.0,
    "pts_total": 90.5,
    "proj_week": 0.0,
-   "pct_owned": 29.31
+   "pct_owned": 29.28
   },
   {
    "id": -16004,
@@ -3013,7 +3013,7 @@
    "injured": false,
    "bye": 6,
    "proj_total": 16.35,
-   "pts_total": 82.0,
+   "pts_total": 84.0,
    "proj_week": 0.96,
    "pct_owned": 29.25
   },
@@ -3029,7 +3029,7 @@
    "proj_total": 20.83,
    "pts_total": 77.5,
    "proj_week": 6.94,
-   "pct_owned": 29.03
+   "pct_owned": 29.02
   },
   {
    "id": 4360689,
@@ -3043,7 +3043,7 @@
    "proj_total": 30.87,
    "pts_total": 173.0,
    "proj_week": 7.72,
-   "pct_owned": 29.0
+   "pct_owned": 28.93
   },
   {
    "id": 4569587,
@@ -3057,7 +3057,7 @@
    "proj_total": 0.0,
    "pts_total": 57.0,
    "proj_week": 0.0,
-   "pct_owned": 28.56
+   "pct_owned": 28.53
   },
   {
    "id": 3055899,
@@ -3071,7 +3071,7 @@
    "proj_total": 0.0,
    "pts_total": 71.4,
    "proj_week": 0.0,
-   "pct_owned": 28.48
+   "pct_owned": 28.42
   },
   {
    "id": 4035687,
@@ -3085,7 +3085,21 @@
    "proj_total": 7.37,
    "pts_total": 15.0,
    "proj_week": 2.46,
-   "pct_owned": 28.15
+   "pct_owned": 28.11
+  },
+  {
+   "id": 4372780,
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "nfl_team": "CAR",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 5,
+   "proj_total": 18.7,
+   "pts_total": 93.0,
+   "proj_week": 6.23,
+   "pct_owned": 27.06
   },
   {
    "id": -16024,
@@ -3099,7 +3113,7 @@
    "proj_total": 12.99,
    "pts_total": 61.0,
    "proj_week": 0.76,
-   "pct_owned": 26.95
+   "pct_owned": 27.01
   },
   {
    "id": 4360234,
@@ -3111,7 +3125,7 @@
    "injured": false,
    "bye": 6,
    "proj_total": 25.71,
-   "pts_total": 148.3,
+   "pts_total": 150.3,
    "proj_week": 8.57,
    "pct_owned": 26.84
   },
@@ -3127,21 +3141,7 @@
    "proj_total": 23.42,
    "pts_total": 129.0,
    "proj_week": 7.81,
-   "pct_owned": 26.72
-  },
-  {
-   "id": 4372780,
-   "name": "Tommy Tremble",
-   "pos": "TE",
-   "nfl_team": "CAR",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 5,
-   "proj_total": 18.7,
-   "pts_total": 93.0,
-   "proj_week": 6.23,
-   "pct_owned": 26.7
+   "pct_owned": 26.67
   },
   {
    "id": -16017,
@@ -3155,7 +3155,7 @@
    "proj_total": 15.69,
    "pts_total": 71.0,
    "proj_week": 0.92,
-   "pct_owned": 26.62
+   "pct_owned": 26.61
   },
   {
    "id": 4362619,
@@ -3169,7 +3169,7 @@
    "proj_total": 3.05,
    "pts_total": 74.0,
    "proj_week": 1.02,
-   "pct_owned": 26.2
+   "pct_owned": 26.08
   },
   {
    "id": 3121422,
@@ -3183,7 +3183,7 @@
    "proj_total": 0.0,
    "pts_total": 36.5,
    "proj_week": 0.0,
-   "pct_owned": 25.93
+   "pct_owned": 25.92
   },
   {
    "id": 3117256,
@@ -3225,7 +3225,7 @@
    "proj_total": 45.93,
    "pts_total": 61.0,
    "proj_week": 7.66,
-   "pct_owned": 24.71
+   "pct_owned": 24.61
   },
   {
    "id": 4686422,
@@ -3242,20 +3242,6 @@
    "pct_owned": 24.57
   },
   {
-   "id": 4242355,
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "nfl_team": "DAL",
-   "slot": "",
-   "injury_status": "INJURY_RESERVE",
-   "injured": true,
-   "bye": 14,
-   "proj_total": 0.0,
-   "pts_total": 42.5,
-   "proj_week": 0.0,
-   "pct_owned": 24.48
-  },
-  {
    "id": 4433970,
    "name": "J.J. McCarthy",
    "pos": "QB",
@@ -3267,7 +3253,21 @@
    "proj_total": 49.91,
    "pts_total": 106.0,
    "proj_week": 8.32,
-   "pct_owned": 24.46
+   "pct_owned": 24.43
+  },
+  {
+   "id": 4242355,
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "nfl_team": "DAL",
+   "slot": "",
+   "injury_status": "INJURY_RESERVE",
+   "injured": true,
+   "bye": 14,
+   "proj_total": 0.0,
+   "pts_total": 42.5,
+   "proj_week": 0.0,
+   "pct_owned": 24.42
   },
   {
    "id": 4678008,
@@ -3281,7 +3281,7 @@
    "proj_total": 13.4,
    "pts_total": 25.0,
    "proj_week": 4.47,
-   "pct_owned": 23.83
+   "pct_owned": 23.8
   },
   {
    "id": 4685261,
@@ -3295,7 +3295,7 @@
    "proj_total": 16.27,
    "pts_total": 72.5,
    "proj_week": 5.42,
-   "pct_owned": 23.45
+   "pct_owned": 23.4
   },
   {
    "id": 4710855,
@@ -3340,6 +3340,20 @@
    "pct_owned": 23.21
   },
   {
+   "id": 5081432,
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "nfl_team": "WSH",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 7,
+   "proj_total": 23.39,
+   "pts_total": 108.0,
+   "proj_week": 7.8,
+   "pct_owned": 22.23
+  },
+  {
    "id": 4601080,
    "name": "Raheim Sanders",
    "pos": "RB",
@@ -3351,21 +3365,7 @@
    "proj_total": 0.62,
    "pts_total": 45.5,
    "proj_week": 0.21,
-   "pct_owned": 22.32
-  },
-  {
-   "id": 5081432,
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "nfl_team": "WSH",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 7,
-   "proj_total": 23.39,
-   "pts_total": 89.5,
-   "proj_week": 7.8,
-   "pct_owned": 22.23
+   "pct_owned": 22.01
   },
   {
    "id": 4685415,
@@ -3379,7 +3379,7 @@
    "proj_total": 5.87,
    "pts_total": 19.0,
    "proj_week": 2.94,
-   "pct_owned": 21.89
+   "pct_owned": 21.87
   },
   {
    "id": 5081335,
@@ -3393,7 +3393,7 @@
    "proj_total": 0.0,
    "pts_total": 124.8,
    "proj_week": 0.0,
-   "pct_owned": 21.74
+   "pct_owned": 21.53
   },
   {
    "id": 5082424,
@@ -3407,7 +3407,7 @@
    "proj_total": 0.0,
    "pts_total": 106.4,
    "proj_week": 0.0,
-   "pct_owned": 21.39
+   "pct_owned": 21.24
   },
   {
    "id": 4723820,
@@ -3421,7 +3421,7 @@
    "proj_total": 16.81,
    "pts_total": 55.0,
    "proj_week": 5.6,
-   "pct_owned": 20.5
+   "pct_owned": 20.44
   },
   {
    "id": 4429023,
@@ -3463,7 +3463,7 @@
    "proj_total": 11.2,
    "pts_total": 65.5,
    "proj_week": 3.73,
-   "pct_owned": 18.59
+   "pct_owned": 18.5
   },
   {
    "id": 4361529,
@@ -3477,7 +3477,7 @@
    "proj_total": 4.01,
    "pts_total": 7.5,
    "proj_week": 2.01,
-   "pct_owned": 18.35
+   "pct_owned": 18.27
   },
   {
    "id": 3917315,
@@ -3491,7 +3491,7 @@
    "proj_total": 0.0,
    "pts_total": 67.0,
    "proj_week": 0.0,
-   "pct_owned": 18.25
+   "pct_owned": 18.24
   },
   {
    "id": 5083754,
@@ -3505,7 +3505,7 @@
    "proj_total": 18.87,
    "pts_total": 93.0,
    "proj_week": 6.29,
-   "pct_owned": 18.18
+   "pct_owned": 18.14
   },
   {
    "id": 4429086,
@@ -3519,7 +3519,7 @@
    "proj_total": 10.23,
    "pts_total": 83.0,
    "proj_week": 5.11,
-   "pct_owned": 17.84
+   "pct_owned": 17.68
   },
   {
    "id": 4040761,
@@ -3533,7 +3533,7 @@
    "proj_total": 0.0,
    "pts_total": 43.5,
    "proj_week": 0.0,
-   "pct_owned": 16.95
+   "pct_owned": 16.88
   },
   {
    "id": 4710714,
@@ -3547,7 +3547,7 @@
    "proj_total": 0.0,
    "pts_total": 0.0,
    "proj_week": 0.0,
-   "pct_owned": 16.5
+   "pct_owned": 16.49
   },
   {
    "id": 2576925,
@@ -3561,7 +3561,7 @@
    "proj_total": 10.08,
    "pts_total": 84.0,
    "proj_week": 5.04,
-   "pct_owned": 16.34
+   "pct_owned": 16.25
   },
   {
    "id": 4912274,
@@ -3575,7 +3575,7 @@
    "proj_total": 6.29,
    "pts_total": 33.0,
    "proj_week": 2.1,
-   "pct_owned": 16.34
+   "pct_owned": 16.22
   },
   {
    "id": 4682745,
@@ -3589,7 +3589,7 @@
    "proj_total": 8.48,
    "pts_total": 22.0,
    "proj_week": 2.83,
-   "pct_owned": 15.64
+   "pct_owned": 15.53
   },
   {
    "id": 4362249,
@@ -3617,7 +3617,7 @@
    "proj_total": 42.73,
    "pts_total": 183.0,
    "proj_week": 7.12,
-   "pct_owned": 15.23
+   "pct_owned": 15.2
   },
   {
    "id": 4032473,
@@ -3657,9 +3657,9 @@
    "injured": false,
    "bye": 7,
    "proj_total": 15.95,
-   "pts_total": 42.5,
+   "pts_total": 44.0,
    "proj_week": 5.32,
-   "pct_owned": 13.82
+   "pct_owned": 13.8
   },
   {
    "id": 4697745,
@@ -3673,7 +3673,7 @@
    "proj_total": 22.74,
    "pts_total": 74.1,
    "proj_week": 7.58,
-   "pct_owned": 13.68
+   "pct_owned": 13.67
   },
   {
    "id": 4569682,
@@ -3687,7 +3687,7 @@
    "proj_total": 15.02,
    "pts_total": 52.0,
    "proj_week": 5.01,
-   "pct_owned": 13.49
+   "pct_owned": 13.47
   },
   {
    "id": 4428557,
@@ -3701,7 +3701,7 @@
    "proj_total": 0.0,
    "pts_total": 18.0,
    "proj_week": 0.0,
-   "pct_owned": 13.46
+   "pct_owned": 13.45
   },
   {
    "id": 2985659,
@@ -3718,20 +3718,6 @@
    "pct_owned": 13.4
   },
   {
-   "id": 2991662,
-   "name": "Mack Hollins",
-   "pos": "WR",
-   "nfl_team": "NE",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 11,
-   "proj_total": 22.29,
-   "pts_total": 68.0,
-   "proj_week": 7.43,
-   "pct_owned": 12.91
-  },
-  {
    "id": 4431353,
    "name": "Xavier Restrepo",
    "pos": "WR",
@@ -3743,7 +3729,21 @@
    "proj_total": 20.11,
    "pts_total": 26.0,
    "proj_week": 6.7,
-   "pct_owned": 12.88
+   "pct_owned": 13.29
+  },
+  {
+   "id": 2991662,
+   "name": "Mack Hollins",
+   "pos": "WR",
+   "nfl_team": "NE",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 11,
+   "proj_total": 22.29,
+   "pts_total": 68.0,
+   "proj_week": 7.43,
+   "pct_owned": 12.9
   },
   {
    "id": 2977187,
@@ -3771,7 +3771,7 @@
    "proj_total": 18.15,
    "pts_total": 50.0,
    "proj_week": 6.05,
-   "pct_owned": 12.38
+   "pct_owned": 12.39
   },
   {
    "id": 5083315,
@@ -3799,7 +3799,7 @@
    "proj_total": 13.06,
    "pts_total": 77.0,
    "proj_week": 0.77,
-   "pct_owned": 12.22
+   "pct_owned": 12.15
   },
   {
    "id": 15683,
@@ -3813,7 +3813,7 @@
    "proj_total": 27.65,
    "pts_total": 26.3,
    "proj_week": 9.22,
-   "pct_owned": 11.72
+   "pct_owned": 11.7
   },
   {
    "id": 4258620,
@@ -3827,7 +3827,7 @@
    "proj_total": 27.47,
    "pts_total": 127.0,
    "proj_week": 9.16,
-   "pct_owned": 11.41
+   "pct_owned": 11.42
   },
   {
    "id": 4869461,
@@ -3869,7 +3869,7 @@
    "proj_total": 0.0,
    "pts_total": 72.5,
    "proj_week": 0.0,
-   "pct_owned": 10.62
+   "pct_owned": 10.59
   },
   {
    "id": 4596334,
@@ -3883,7 +3883,7 @@
    "proj_total": 6.49,
    "pts_total": 36.5,
    "proj_week": 2.16,
-   "pct_owned": 10.43
+   "pct_owned": 10.4
   },
   {
    "id": 4241463,
@@ -3897,7 +3897,7 @@
    "proj_total": 10.39,
    "pts_total": 60.0,
    "proj_week": 3.46,
-   "pct_owned": 10.38
+   "pct_owned": 10.36
   },
   {
    "id": 4635008,
@@ -3925,7 +3925,7 @@
    "proj_total": 0.0,
    "pts_total": 0.0,
    "proj_week": 0.0,
-   "pct_owned": 9.46
+   "pct_owned": 9.38
   },
   {
    "id": 2578570,
@@ -3939,7 +3939,7 @@
    "proj_total": 34.42,
    "pts_total": 165.5,
    "proj_week": 5.74,
-   "pct_owned": 8.36
+   "pct_owned": 8.34
   },
   {
    "id": 3122840,
@@ -3953,7 +3953,7 @@
    "proj_total": 0.0,
    "pts_total": 146.0,
    "proj_week": 0.0,
-   "pct_owned": 7.92
+   "pct_owned": 7.89
   },
   {
    "id": -16013,
@@ -3967,7 +3967,7 @@
    "proj_total": 9.75,
    "pts_total": 56.0,
    "proj_week": 0.57,
-   "pct_owned": 7.79
+   "pct_owned": 7.75
   },
   {
    "id": 4431431,
@@ -3981,7 +3981,7 @@
    "proj_total": 7.98,
    "pts_total": 34.0,
    "proj_week": 2.66,
-   "pct_owned": 7.55
+   "pct_owned": 7.58
   },
   {
    "id": 4428850,
@@ -4023,7 +4023,7 @@
    "proj_total": 9.56,
    "pts_total": 10.5,
    "proj_week": 3.19,
-   "pct_owned": 7.36
+   "pct_owned": 7.38
   },
   {
    "id": 8439,
@@ -4037,7 +4037,7 @@
    "proj_total": 0.0,
    "pts_total": 141.0,
    "proj_week": 0.0,
-   "pct_owned": 7.26
+   "pct_owned": 7.25
   },
   {
    "id": 4363538,
@@ -4051,7 +4051,7 @@
    "proj_total": 22.9,
    "pts_total": 117.0,
    "proj_week": 7.63,
-   "pct_owned": 7.09
+   "pct_owned": 7.07
   },
   {
    "id": 4426339,
@@ -4065,7 +4065,7 @@
    "proj_total": 16.38,
    "pts_total": 54.5,
    "proj_week": 8.19,
-   "pct_owned": 6.91
+   "pct_owned": 7.01
   },
   {
    "id": 3917792,
@@ -4082,20 +4082,6 @@
    "pct_owned": 6.72
   },
   {
-   "id": -16006,
-   "name": "Cowboys D/ST",
-   "pos": "D/ST",
-   "nfl_team": "DAL",
-   "slot": "",
-   "injury_status": [],
-   "injured": false,
-   "bye": 14,
-   "proj_total": 9.46,
-   "pts_total": 17.0,
-   "proj_week": 0.56,
-   "pct_owned": 6.39
-  },
-  {
    "id": 3124084,
    "name": "Joey Slye",
    "pos": "K",
@@ -4107,7 +4093,21 @@
    "proj_total": 25.46,
    "pts_total": 118.1,
    "proj_week": 8.49,
-   "pct_owned": 6.39
+   "pct_owned": 6.46
+  },
+  {
+   "id": -16006,
+   "name": "Cowboys D/ST",
+   "pos": "D/ST",
+   "nfl_team": "DAL",
+   "slot": "",
+   "injury_status": [],
+   "injured": false,
+   "bye": 14,
+   "proj_total": 9.46,
+   "pts_total": 17.0,
+   "proj_week": 0.56,
+   "pct_owned": 6.38
   },
   {
    "id": 4430834,
@@ -4121,7 +4121,7 @@
    "proj_total": 11.87,
    "pts_total": 12.5,
    "proj_week": 3.96,
-   "pct_owned": 6.25
+   "pct_owned": 6.24
   },
   {
    "id": 4570037,
@@ -4149,7 +4149,7 @@
    "proj_total": 21.56,
    "pts_total": 37.5,
    "proj_week": 7.19,
-   "pct_owned": 5.54
+   "pct_owned": 5.62
   },
   {
    "id": 4715355,
@@ -4177,7 +4177,7 @@
    "proj_total": 18.2,
    "pts_total": 75.5,
    "proj_week": 6.07,
-   "pct_owned": 5.29
+   "pct_owned": 5.31
   },
   {
    "id": 4242512,
@@ -4191,7 +4191,7 @@
    "proj_total": 41.74,
    "pts_total": 108.0,
    "proj_week": 6.96,
-   "pct_owned": 5.27
+   "pct_owned": 5.28
   },
   {
    "id": 4430968,
@@ -4205,7 +4205,7 @@
    "proj_total": 5.49,
    "pts_total": 45.5,
    "proj_week": 2.74,
-   "pct_owned": 5.14
+   "pct_owned": 5.13
   },
   {
    "id": 4360939,
@@ -4219,21 +4219,7 @@
    "proj_total": 0.0,
    "pts_total": 60.5,
    "proj_week": 0.0,
-   "pct_owned": 5.13
-  },
-  {
-   "id": 4567156,
-   "name": "Treylon Burks",
-   "pos": "WR",
-   "nfl_team": "WSH",
-   "slot": "",
-   "injury_status": "OUT",
-   "injured": true,
-   "bye": 7,
-   "proj_total": 10.4,
-   "pts_total": 67.0,
-   "proj_week": 5.2,
-   "pct_owned": 5.11
+   "pct_owned": 5.12
   },
   {
    "id": 2973405,
@@ -4247,6 +4233,20 @@
    "proj_total": 16.42,
    "pts_total": 76.5,
    "proj_week": 5.47,
+   "pct_owned": 5.09
+  },
+  {
+   "id": 4567156,
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "nfl_team": "WSH",
+   "slot": "",
+   "injury_status": "OUT",
+   "injured": true,
+   "bye": 7,
+   "proj_total": 10.4,
+   "pts_total": 67.0,
+   "proj_week": 5.2,
    "pct_owned": 5.09
   },
   {
@@ -4303,7 +4303,7 @@
    "proj_total": 0.0,
    "pts_total": 110.0,
    "proj_week": 0.0,
-   "pct_owned": 4.68
+   "pct_owned": 4.67
   },
   {
    "id": 4367209,
@@ -4329,7 +4329,7 @@
    "injured": false,
    "bye": 13,
    "proj_total": 13.41,
-   "pts_total": 59.0,
+   "pts_total": 56.0,
    "proj_week": 0.79,
    "pct_owned": 4.46
   },
@@ -4357,7 +4357,7 @@
    "injured": false,
    "bye": 13,
    "proj_total": 9.94,
-   "pts_total": 51.5,
+   "pts_total": 53.5,
    "proj_week": 3.31,
    "pct_owned": 4.33
   },
@@ -4373,7 +4373,21 @@
    "proj_total": 11.32,
    "pts_total": 27.5,
    "proj_week": 3.77,
-   "pct_owned": 4.17
+   "pct_owned": 4.18
+  },
+  {
+   "id": 4869132,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "nfl_team": "ARI",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 14,
+   "proj_total": 23.29,
+   "pts_total": 45.0,
+   "proj_week": 7.76,
+   "pct_owned": 4.11
   },
   {
    "id": 4240391,
@@ -4390,20 +4404,6 @@
    "pct_owned": 4.06
   },
   {
-   "id": 4869132,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "nfl_team": "ARI",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 14,
-   "proj_total": 23.29,
-   "pts_total": 45.0,
-   "proj_week": 7.76,
-   "pct_owned": 4.05
-  },
-  {
    "id": 4430802,
    "name": "Darnell Washington",
    "pos": "TE",
@@ -4415,7 +4415,21 @@
    "proj_total": 12.5,
    "pts_total": 60.0,
    "proj_week": 4.17,
-   "pct_owned": 3.94
+   "pct_owned": 4.0
+  },
+  {
+   "id": 5123663,
+   "name": "Isaac TeSlaa",
+   "pos": "WR",
+   "nfl_team": "DET",
+   "slot": "",
+   "injury_status": "ACTIVE",
+   "injured": false,
+   "bye": 6,
+   "proj_total": 11.94,
+   "pts_total": 42.0,
+   "proj_week": 3.98,
+   "pct_owned": 3.79
   },
   {
    "id": 4870847,
@@ -4443,7 +4457,7 @@
    "proj_total": 2.02,
    "pts_total": 30.0,
    "proj_week": 0.67,
-   "pct_owned": 3.67
+   "pct_owned": 3.66
   },
   {
    "id": 3116406,
@@ -4457,20 +4471,6 @@
    "proj_total": 0,
    "pts_total": 0.0,
    "proj_week": 0,
-   "pct_owned": 3.42
-  },
-  {
-   "id": 5123663,
-   "name": "Isaac TeSlaa",
-   "pos": "WR",
-   "nfl_team": "DET",
-   "slot": "",
-   "injury_status": "ACTIVE",
-   "injured": false,
-   "bye": 6,
-   "proj_total": 11.94,
-   "pts_total": 42.0,
-   "proj_week": 3.98,
    "pct_owned": 3.4
   },
   {
@@ -4499,7 +4499,7 @@
    "proj_total": 0.0,
    "pts_total": 32.5,
    "proj_week": 0.0,
-   "pct_owned": 3.32
+   "pct_owned": 3.31
   },
   {
    "id": 16339,
